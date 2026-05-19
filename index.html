@@ -1,0 +1,960 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SAIS IGCSE History 0470 | Revision</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+:root{--navy:#1B2B4B;--navy-l:#2A3E6B;--gold:#C9A84C;--gold-l:#E8C96A;--core:#8B1A1A;--core-l:#FDF0F0;--core-b:#E8A0A0;--depth:#1A3A5C;--depth-l:#EEF4FB;--depth-b:#7BAFD4;--src:#2D6A4F;--src-l:#EEF8F2;--src-b:#74C69D;--sk:#6B3FA0;--sk-l:#F5F0FF;--sk-b:#B39DDB;--bg:#F2F0EB;--card:#FFF;--text:#1E1E2E;--tl:#5A6070;--r:12px;--sh:0 2px 14px rgba(0,0,0,0.09);}
+body{font-family:'Nunito',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;}
+.hdr{background:linear-gradient(135deg,var(--navy),#0D1B35);padding:16px 20px 12px;border-bottom:4px solid var(--gold);}
+.hdr-i{display:flex;align-items:center;gap:14px;max-width:1000px;margin:0 auto;}
+.hdr-crest{background:var(--gold);border-radius:9px;padding:7px 10px;font-size:19px;flex-shrink:0;}
+.hdr-title{font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:800;color:white;}
+.hdr-sub{font-size:0.76rem;color:rgba(255,255,255,0.65);font-weight:600;margin-top:2px;}
+.pills{display:flex;gap:5px;margin-top:5px;flex-wrap:wrap;}
+.pill{background:rgba(255,255,255,0.12);color:rgba(255,255,255,0.8);font-size:0.69rem;font-weight:700;padding:2px 8px;border-radius:18px;border:1px solid rgba(255,255,255,0.18);}
+.nav{background:white;display:flex;overflow-x:auto;padding:0 14px;border-bottom:3px solid var(--bg);box-shadow:0 2px 8px rgba(0,0,0,0.06);}
+.nav::-webkit-scrollbar{height:0;}
+.nb{background:none;border:none;font-family:'Nunito',sans-serif;font-size:0.81rem;font-weight:800;padding:12px 14px;cursor:pointer;color:var(--tl);border-bottom:3px solid transparent;margin-bottom:-3px;transition:all .2s;white-space:nowrap;}
+.nb:hover{color:var(--navy);}
+.nb.on{color:var(--navy);border-bottom-color:var(--gold);}
+.tc{display:none;padding:18px 14px;max-width:1000px;margin:0 auto;}
+.tc.on{display:block;}
+.snav{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px;}
+.sb{border:2px solid transparent;font-family:'Nunito',sans-serif;font-size:0.78rem;font-weight:800;padding:7px 14px;border-radius:22px;cursor:pointer;transition:all .2s;}
+.sb.cs{background:var(--core-l);color:var(--core);}
+.sb.cs.on{background:var(--core);color:white;}
+.sb.ds{background:var(--depth-l);color:var(--depth);}
+.sb.ds.on{background:var(--depth);color:white;}
+.sc{display:none;}
+.sc.on{display:block;}
+.ts{margin-bottom:14px;}
+.th{display:flex;align-items:center;gap:9px;padding:11px 15px;border-radius:var(--r) var(--r) 0 0;cursor:pointer;}
+.th h2{font-family:'Playfair Display',serif;font-size:.93rem;font-weight:700;flex:1;}
+.arr{transition:transform .3s;}
+.th.open .arr{transform:rotate(180deg);}
+.tb{background:white;border-radius:0 0 var(--r) var(--r);padding:16px;border:1px solid #E0DDD6;border-top:none;display:none;}
+.tb.on{display:block;}
+.ch{background:var(--core-l);border:1px solid var(--core-b);color:var(--core);border-bottom:none;}
+.dh{background:var(--depth-l);border:1px solid var(--depth-b);color:var(--depth);border-bottom:none;}
+.kbox{background:linear-gradient(135deg,#FFF9E6,#FFF3CC);border-left:4px solid var(--gold);padding:9px 13px;border-radius:0 8px 8px 0;margin:9px 0;font-size:.86rem;}
+.etip{background:var(--sk-l);border-left:4px solid var(--sk);padding:9px 13px;border-radius:0 8px 8px 0;margin:9px 0;font-size:.86rem;}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:9px 0;}
+@media(max-width:560px){.g2{grid-template-columns:1fr;}}
+.mc{background:#F8F7F3;border-radius:9px;padding:11px;border:1px solid #E8E4DC;}
+.mc h4{font-size:.79rem;font-weight:800;margin-bottom:5px;text-transform:uppercase;letter-spacing:.3px;}
+p,li{font-size:.87rem;line-height:1.65;}
+ul,ol{padding-left:16px;margin:5px 0;}
+li{margin-bottom:3px;}
+h3{font-size:.9rem;font-weight:800;margin:11px 0 5px;color:var(--navy);}
+table{width:100%;border-collapse:collapse;margin:8px 0;font-size:.83rem;}
+th{background:var(--navy);color:white;padding:7px 9px;text-align:left;font-weight:700;}
+td{padding:6px 9px;border-bottom:1px solid #EEEAE4;}
+tr:nth-child(even) td{background:#F8F7F3;}
+.tl{position:relative;padding-left:18px;margin:9px 0;}
+.tl::before{content:'';position:absolute;left:5px;top:4px;bottom:4px;width:2px;background:var(--gold);border-radius:2px;}
+.tli{position:relative;margin-bottom:8px;padding-left:10px;}
+.tli::before{content:'';position:absolute;left:-14px;top:6px;width:9px;height:9px;border-radius:50%;background:var(--gold);border:2px solid white;box-shadow:0 0 0 2px var(--gold);}
+.tli-d{font-size:.73rem;font-weight:800;color:var(--gold);text-transform:uppercase;}
+.tli-t{font-size:.85rem;line-height:1.5;}
+.imgslot{background:linear-gradient(135deg,#F8F7F3,#F0EDE4);border:2px dashed #C0B99A;border-radius:9px;padding:16px;text-align:center;margin:12px 0;color:var(--tl);font-size:.82rem;font-style:italic;}
+.imgslot strong{display:block;font-size:.87rem;color:var(--navy);margin-bottom:3px;font-style:normal;}
+.fc-ctrls{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-bottom:12px;}
+.fc-fb{border:2px solid #E0DDD6;background:white;color:var(--tl);font-family:'Nunito',sans-serif;font-size:.77rem;font-weight:700;padding:5px 12px;border-radius:16px;cursor:pointer;transition:all .2s;}
+.fc-fb.on{background:var(--navy);color:white;border-color:var(--navy);}
+.fc-ct{margin-left:auto;font-size:.79rem;color:var(--tl);font-weight:700;}
+.fc-prog{background:#E0DDD6;border-radius:8px;height:5px;margin-bottom:12px;}
+.fc-bar{height:5px;border-radius:8px;background:var(--gold);transition:width .4s;}
+.fc-hint{text-align:center;font-size:.77rem;color:var(--tl);margin-bottom:7px;}
+.fc-wrap{perspective:1000px;height:200px;position:relative;margin-bottom:12px;}
+.fc-card{width:100%;height:200px;position:absolute;cursor:pointer;transform-style:preserve-3d;transition:transform .55s;}
+.fc-card.flipped{transform:rotateY(180deg);}
+.fcf{position:absolute;width:100%;height:100%;border-radius:var(--r);padding:22px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;backface-visibility:hidden;}
+.fc-fr{background:white;border:2px solid #E0DDD6;box-shadow:var(--sh);}
+.fc-fr .ftop{font-size:.69rem;font-weight:800;text-transform:uppercase;letter-spacing:.6px;opacity:.5;margin-bottom:9px;}
+.fc-fr .fq{font-size:.98rem;font-weight:800;color:var(--navy);font-family:'Playfair Display',serif;line-height:1.4;}
+.fc-bk{background:var(--navy);color:white;transform:rotateY(180deg);}
+.fc-bk .fa{font-size:.88rem;font-weight:600;line-height:1.65;white-space:pre-line;}
+.fcnav{display:flex;gap:9px;justify-content:center;margin-bottom:11px;}
+.fcnav button{border:none;font-family:'Nunito',sans-serif;font-weight:800;font-size:.87rem;padding:9px 20px;border-radius:9px;cursor:pointer;color:white;transition:all .2s;}
+.fcnav button:disabled{background:#CBD5E1;}
+.fcprev{background:#94A3B8;}.fcnext{background:var(--navy);}
+.quiz-top{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px;}
+.qtb{border:none;font-family:'Nunito',sans-serif;font-size:.77rem;font-weight:800;padding:7px 13px;border-radius:16px;cursor:pointer;transition:all .2s;background:#E8E4DC;color:var(--navy);}
+.qtb.on{background:var(--navy);color:white;}
+.qwrap{background:white;border-radius:var(--r);padding:20px;box-shadow:var(--sh);margin-bottom:12px;}
+.qprog{display:flex;align-items:center;gap:9px;margin-bottom:14px;}
+.qpb{flex:1;background:#E0DDD6;border-radius:8px;height:7px;}
+.qpf{height:7px;border-radius:8px;background:linear-gradient(90deg,var(--core),var(--depth));transition:width .4s;}
+.qct{font-size:.79rem;font-weight:700;color:var(--tl);white-space:nowrap;}
+.qtxt{font-family:'Playfair Display',serif;font-size:.98rem;font-weight:700;color:var(--navy);margin-bottom:14px;line-height:1.5;}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+@media(max-width:500px){.opts{grid-template-columns:1fr;}}
+.opt{background:#F8F7F3;border:2px solid #E0DDD6;border-radius:9px;padding:11px 13px;font-family:'Nunito',sans-serif;font-size:.86rem;font-weight:700;cursor:pointer;text-align:left;transition:all .2s;color:var(--text);}
+.opt:hover:not(:disabled){background:var(--depth-l);border-color:var(--depth-b);transform:translateY(-1px);}
+.opt.correct{background:#DCFCE7;border-color:#16A34A;color:#14532D;}
+.opt.wrong{background:#FEE2E2;border-color:#EF4444;color:#991B1B;}
+.opt.show-c{background:#DCFCE7;border-color:#16A34A;color:#14532D;}
+.qfb{text-align:center;padding:11px;font-size:.93rem;font-weight:800;margin-top:10px;border-radius:9px;}
+.fbok{background:#DCFCE7;color:#14532D;}.fbno{background:#FEE2E2;color:#991B1B;}
+.qnxt{display:block;margin:11px auto 0;background:var(--navy);color:white;border:none;font-family:'Nunito',sans-serif;font-size:.88rem;font-weight:800;padding:10px 26px;border-radius:9px;cursor:pointer;}
+.scr{text-align:center;padding:26px 20px;background:white;border-radius:var(--r);box-shadow:var(--sh);}
+.scr-em{font-size:3.2rem;margin-bottom:11px;}
+.scr-ttl{font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:700;color:var(--navy);margin-bottom:6px;}
+.scr-n{font-size:2.2rem;font-weight:900;margin-bottom:5px;}
+.scr-msg{font-size:.92rem;color:var(--tl);margin-bottom:16px;}
+.scr-btn{background:var(--navy);color:white;border:none;font-family:'Nunito',sans-serif;font-size:.9rem;font-weight:800;padding:11px 26px;border-radius:9px;cursor:pointer;margin:4px;}
+.scr-btn.s{background:#E8E4DC;color:var(--navy);}
+.ep-nav{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px;}
+.epb{border:none;font-family:'Nunito',sans-serif;font-size:.78rem;font-weight:800;padding:7px 14px;border-radius:16px;cursor:pointer;background:#E8E4DC;color:var(--navy);}
+.epb.on{background:var(--navy);color:white;}
+.epsc{display:none;}
+.epsc.on{display:block;}
+.eqc{background:white;border-radius:var(--r);border:1px solid #E0DDD6;margin-bottom:12px;overflow:hidden;box-shadow:0 1px 5px rgba(0,0,0,.07);}
+.eqhd{padding:12px 15px;display:flex;align-items:center;gap:9px;flex-wrap:wrap;}
+.eqnum{background:var(--navy);color:white;width:27px;height:27px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.74rem;font-weight:800;flex-shrink:0;}
+.eqmk{margin-left:auto;background:#F8F7F3;color:var(--tl);font-size:.72rem;font-weight:700;padding:2px 7px;border-radius:7px;}
+.eqpaper{font-size:.71rem;font-weight:800;padding:2px 7px;border-radius:7px;}
+.p1t{background:var(--core-l);color:var(--core);}
+.p2t{background:var(--src-l);color:var(--src);}
+.p4t{background:var(--depth-l);color:var(--depth);}
+.eqbd{padding:0 15px 12px;}
+.eqq{font-family:'Playfair Display',serif;font-size:.93rem;line-height:1.5;margin-bottom:9px;color:var(--navy);}
+.eqctx{background:#F8F7F3;border-left:4px solid var(--gold);padding:9px 13px;border-radius:0 8px 8px 0;margin-bottom:9px;font-size:.84rem;font-style:italic;}
+.msbtn{background:#F8F7F3;border:2px solid #E0DDD6;color:var(--navy);font-family:'Nunito',sans-serif;font-size:.78rem;font-weight:800;padding:6px 13px;border-radius:7px;cursor:pointer;}
+.msbtn:hover{background:var(--navy);color:white;border-color:var(--navy);}
+.msbox{display:none;background:#EEF5EE;border:1px solid #A8D5B8;border-radius:7px;padding:11px;margin-top:8px;font-size:.83rem;line-height:1.68;white-space:pre-line;}
+.msbox.on{display:block;}
+.mslbl{font-weight:800;color:#16A34A;font-size:.76rem;text-transform:uppercase;margin-bottom:3px;}
+.tbox{background:var(--sk-l);border:2px solid var(--sk-b);border-radius:var(--r);padding:14px;margin-bottom:14px;}
+.tbox h3{color:var(--sk);margin-top:0;}
+.src-card{background:white;border-radius:var(--r);border:2px solid var(--src-b);margin-bottom:14px;}
+.src-hd{background:var(--src-l);padding:11px 15px;border-radius:var(--r) var(--r) 0 0;}
+.src-hd h3{font-family:'Playfair Display',serif;font-size:.92rem;font-weight:700;color:#1A5C3A;}
+.src-bd{padding:15px;}
+.src-txt{background:#FAFAF7;border:1px solid #E0DDD6;border-radius:8px;padding:13px;margin-bottom:11px;font-style:italic;font-size:.87rem;line-height:1.68;}
+.src-attr{font-size:.77rem;font-weight:800;color:var(--tl);margin-top:5px;font-style:normal;}
+.src-q{font-size:.88rem;font-weight:700;color:var(--navy);margin:9px 0 6px;}
+.src-mk{font-size:.71rem;font-weight:800;background:var(--src-l);color:var(--src);padding:2px 6px;border-radius:7px;}
+.kwsb{width:100%;padding:11px 14px;border:2px solid #E0DDD6;border-radius:9px;font-family:'Nunito',sans-serif;font-size:.87rem;margin-bottom:12px;outline:none;}
+.kwsb:focus{border-color:var(--navy);}
+.kwg{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:8px;}
+.kwc{background:white;border-radius:9px;padding:12px;border-left:4px solid var(--navy);}
+.kwc.ck{border-left-color:var(--core);}
+.kwc.dk{border-left-color:var(--depth);}
+.kwc.sk{border-left-color:var(--src);}
+.kww{font-weight:900;font-size:.89rem;margin-bottom:3px;}
+.kwd{font-size:.8rem;color:var(--tl);line-height:1.5;}
+.kwnone{text-align:center;padding:32px;color:var(--tl);font-weight:700;}
+::-webkit-scrollbar{width:5px;height:5px;}
+::-webkit-scrollbar-thumb{background:#C0B99A;border-radius:3px;}
+</style>
+</head>
+<body>
+<div class="hdr"><div class="hdr-i">
+<div class="hdr-crest">🏛️</div>
+<div>
+<div class="hdr-title">SAIS IGCSE History Revision</div>
+<div class="hdr-sub">Cambridge 0470 &nbsp;|&nbsp; Option B: 20th Century + Depth Study: Nazi Germany 1918–45</div>
+<div class="pills"><span class="pill">P1: Structured Qs (40%)</span><span class="pill">P2: USSR & Eastern Europe (33%)</span><span class="pill">P4: Nazi Germany (27%)</span></div>
+</div>
+</div></div>
+<nav class="nav">
+<button class="nb on" onclick="showTab('topics',this)">📚 Topics</button>
+<button class="nb" onclick="showTab('flashcards',this)">🃏 Flashcards</button>
+<button class="nb" onclick="showTab('quiz',this)">🎮 Quiz</button>
+<button class="nb" onclick="showTab('practice',this)">✏️ Exam Practice</button>
+<button class="nb" onclick="showTab('sources',this)">📜 Source Skills</button>
+<button class="nb" onclick="showTab('keywords',this)">🔑 Key Terms</button>
+</nav>
+
+<!-- TOPICS -->
+<div id="topics" class="tc on">
+<div class="snav">
+<button class="sb cs on" onclick="showSub(this,'csc')">🌍 Core Content (Option B)</button>
+<button class="sb ds" onclick="showSub(this,'dsc')">🇩🇪 Nazi Germany (Depth Study)</button>
+</div>
+
+<div id="csc" class="sc on">
+<!-- T1 VERSAILLES -->
+<div class="ts"><div class="th ch" onclick="togT(this)"><span>⚖️</span><h2>1. Was the Treaty of Versailles Fair? (1919)</h2><span class="arr">▼</span></div>
+<div class="tb">
+<p>The Paris Peace Conference (1919) decided Germany's fate. The "Big Three": <strong>Wilson</strong> (USA — Fourteen Points), <strong>Lloyd George</strong> (Britain — worried about too harsh terms), <strong>Clemenceau</strong> (France — wanted maximum punishment).</p>
+<div class="imgslot"><strong>IMAGE 9 — Insert here:</strong> Political cartoon about the Treaty of Versailles / Big Three / German humiliation</div>
+<h3>The terms — BRAT</h3>
+<div class="g2">
+<div class="mc"><h4 style="color:var(--core)">B — Blame (Article 231)</h4><p>Germany accepts sole guilt for the war. The "War Guilt Clause." Germans called it the Kriegsschuldlüge — the "war guilt lie." Enormously resented.</p></div>
+<div class="mc"><h4 style="color:var(--core)">R — Reparations</h4><p>£6.6 billion set in 1921. Final payment made 2010. Devastated the German economy. Caused hyperinflation. Gave Hitler a key propaganda tool.</p></div>
+<div class="mc"><h4 style="color:var(--core)">A — Army</h4><p>100,000 soldiers maximum. No air force. Navy limited to 6 warships. Rhineland demilitarised. No Anschluss (union) with Austria allowed.</p></div>
+<div class="mc"><h4 style="color:var(--core)">T — Territory</h4><p>Lost 13% territory, 10% population. Alsace-Lorraine → France. Posen/West Prussia → Poland (Polish Corridor). Danzig = free city. All colonies lost.</p></div>
+</div>
+<table><tr><th>Was FAIR — because...</th><th>Was UNFAIR — because...</th></tr>
+<tr><td>Germany caused enormous suffering (20 million died)</td><td>Germany did not start the war alone — shared blame</td></tr>
+<tr><td>France and Belgium suffered far worse damage</td><td>Article 231 was a humiliating lie used for propaganda</td></tr>
+<tr><td>Germany imposed even harsher terms on Russia (Brest-Litovsk 1918)</td><td>Germany not invited to negotiate — a "diktat"</td></tr>
+<tr><td>Wilson's Fourteen Points gave basis for fair peace</td><td>Self-determination denied to Germans in Austria, Sudetenland</td></tr></table>
+<div class="kbox">⭐ Key judgement: The Treaty was harsh enough to humiliate but not destroy Germany — creating resentment without actually preventing a future threat. A.J.P. Taylor: "neither a peace of reconciliation nor a peace of annihilation."</div>
+<div class="etip">For (c) "How far was the Treaty fair?" — argue both sides explicitly, then make a clear sustained judgement. Strongest answers explain WHY the harshness proved destabilising, not just list terms.</div>
+</div></div>
+
+<!-- T2 LEAGUE -->
+<div class="ts"><div class="th ch" onclick="togT(this)"><span>🕊️</span><h2>2. Was the League of Nations a Success? (1919–39)</h2><span class="arr">▼</span></div>
+<div class="tb">
+<h3>Structure</h3>
+<div class="g2">
+<div class="mc"><h4>Assembly</h4><p>All members, met annually, one vote each. Could recommend action but unanimous agreement needed.</p></div>
+<div class="mc"><h4>Council</h4><p>5 permanent members (Britain, France, Italy, Japan — USA never joined) + elected members. Major decisions needed unanimity.</p></div>
+<div class="mc"><h4>Permanent Court of Justice</h4><p>Settled international disputes. No enforcement mechanism.</p></div>
+<div class="mc"><h4>Agencies</h4><p>ILO; Health Organisation; Refugee Commission. Genuine humanitarian successes here.</p></div>
+</div>
+<h3>Weaknesses from the start</h3>
+<ul><li><strong>USA never joined</strong> — Senate rejected membership 1920. Massively weakened authority, finances and credibility</li>
+<li>Germany, USSR, defeated nations excluded initially — not truly international</li>
+<li><strong>No army</strong> — relied on economic sanctions and moral pressure only</li>
+<li>All decisions had to be unanimous — one veto blocked everything</li>
+<li>Britain and France had conflicting interests and could not always agree</li></ul>
+<table><tr><th>✅ Successes</th><th>❌ Failures</th></tr>
+<tr><td>Åland Islands 1921 — Finland vs Sweden resolved peacefully</td><td>Manchuria 1931 — Japan invaded; League condemned but Japan simply left the League</td></tr>
+<tr><td>Upper Silesia 1921 — fair plebiscite organised</td><td>Abyssinia 1935 — Italy invaded; sanctions imposed but oil excluded; Britain/France signed Hoare-Laval Pact secretly</td></tr>
+<tr><td>Refugee Commission — helped 400,000 WW1 POWs return home</td><td>Disarmament Conference 1932-33 — completely failed</td></tr>
+<tr><td>Health Organisation — fought typhus, malaria globally</td><td>Wall Street Crash 1929 — economic depression increased nationalism; League could not respond</td></tr></table>
+<div class="kbox">⭐ Key assessment: The League was effective in the 1920s on smaller disputes but failed completely against major powers in the 1930s. Its fundamental flaw was the absence of the USA and a lack of military force.</div>
+<div class="etip">This is often Paper 2's prescribed topic in different years. Always use SPECIFIC examples — name the disputes, dates and outcomes. "It sometimes succeeded" scores nothing without evidence.</div>
+</div></div>
+
+<!-- T3 ROAD TO WW2 -->
+<div class="ts"><div class="th ch" onclick="togT(this)"><span>⚔️</span><h2>3. The Road to World War Two (1933–39)</h2><span class="arr">▼</span></div>
+<div class="tb">
+<div class="imgslot"><strong>IMAGE 10 — Insert here:</strong> Political cartoon about appeasement (Chamberlain/Hitler, "stepping stones", or similar)</div>
+<h3>Hitler's foreign policy aims</h3>
+<ul><li>Destroy the Treaty of Versailles</li><li>Unite all German-speaking peoples (Anschluss, Sudetenland)</li><li>Gain <em>Lebensraum</em> (living space) in Eastern Europe</li><li>Destroy communism / defeat the USSR</li></ul>
+<div class="tl">
+<div class="tli"><div class="tli-d">1933</div><div class="tli-t">Germany leaves League of Nations; begins secret rearmament</div></div>
+<div class="tli"><div class="tli-d">1935</div><div class="tli-t">Saar plebiscite — returns to Germany. Anglo-German Naval Agreement — Britain accepts German rearmament. Conscription reintroduced (breaking Versailles)</div></div>
+<div class="tli"><div class="tli-d">1936</div><div class="tli-t">Remilitarisation of the Rhineland — France/Britain do nothing. Rome-Berlin Axis signed. Anti-Comintern Pact with Japan</div></div>
+<div class="tli"><div class="tli-d">1938 Mar</div><div class="tli-t">Anschluss — Austria annexed. Britain/France protest but do nothing</div></div>
+<div class="tli"><div class="tli-d">1938 Sep</div><div class="tli-t">Sudetenland crisis. Munich Agreement — Britain/France give Hitler the Sudetenland. "Peace for our time."</div></div>
+<div class="tli"><div class="tli-d">1939 Mar</div><div class="tli-t">Hitler seizes rest of Czechoslovakia — breaking his own promise. Appeasement finally abandoned</div></div>
+<div class="tli"><div class="tli-d">1939 Aug</div><div class="tli-t">Nazi-Soviet Pact — Germany/USSR agree not to attack each other; secretly agree to divide Poland</div></div>
+<div class="tli"><div class="tli-d">1939 Sep 1</div><div class="tli-t">Germany invades Poland → Britain and France declare war on Germany (3 Sept). WW2 begins</div></div>
+</div>
+<h3>Why did Britain and France follow a policy of appeasement?</h3>
+<div class="g2">
+<div class="mc"><h4>Arguments FOR appeasement</h4><ul><li>Fear of another devastating war</li><li>Genuine belief Hitler's demands were reasonable</li><li>Economic weakness — could not afford rearmament</li><li>USSR feared more than Nazi Germany</li><li>British Empire hard to defend</li></ul></div>
+<div class="mc"><h4>Arguments AGAINST appeasement</h4><ul><li>Simply delayed war, giving Hitler more time to prepare</li><li>Humiliated Czechoslovakia — alienated potential allies</li><li>Convinced Hitler Britain/France would always back down</li><li>Nazi-Soviet Pact made possible by weak Western response</li><li>Churchill: "You had the choice between war and dishonour..."</li></ul></div>
+</div>
+<div class="kbox">⭐ "Who was to blame for WW2?" — Hitler gets most blame (deliberate expansionist policy) but appeasement, Treaty of Versailles, and Nazi-Soviet Pact are all contributing factors.</div>
+</div></div>
+
+<!-- T4 COLD WAR -->
+<div class="ts"><div class="th ch" onclick="togT(this)"><span>❄️</span><h2>4. Who is to Blame for the Cold War? (1945–49)</h2><span class="arr">▼</span></div>
+<div class="tb">
+<h3>What was the Cold War?</h3>
+<p>A state of <strong>political tension and rivalry</strong> between the USA (and Western allies) and the USSR (and its satellite states) from 1945 to 1991. No direct military conflict between the superpowers, but arms race, proxy wars, and ideological competition.</p>
+<div class="g2">
+<div class="mc"><h4>USA</h4><p>Democracy + capitalism. Feared spread of communism. Wealthy; had the atomic bomb (1945). Wanted free elections in Eastern Europe. Wilson/Marshall Plan: rebuild Europe to prevent communism.</p></div>
+<div class="mc"><h4>USSR</h4><p>Communist dictatorship. Stalin feared Western invasion. Wanted buffer zone of friendly states in Eastern Europe. Devastated by WW2 (27 million dead). Felt surrounded by hostile powers.</p></div>
+</div>
+<div class="tl">
+<div class="tli"><div class="tli-d">Feb 1945</div><div class="tli-t">Yalta Conference — Big Three (Roosevelt, Churchill, Stalin) agree: free elections in liberated Europe; Germany divided into zones; USSR joins war against Japan</div></div>
+<div class="tli"><div class="tli-d">Jul 1945</div><div class="tli-t">Potsdam Conference — Truman (new US President; less trusting of Stalin), Attlee, Stalin. Disagreements over reparations and Poland. Truman hints at atomic bomb.</div></div>
+<div class="tli"><div class="tli-d">1946</div><div class="tli-t">Churchill's "Iron Curtain" speech — describes Soviet domination of Eastern Europe. Long Telegram — Kennan warns Stalin seeking to expand communism globally</div></div>
+<div class="tli"><div class="tli-d">Mar 1947</div><div class="tli-t">Truman Doctrine — USA pledges to support "free peoples resisting subjugation." Greece and Turkey given $400m aid</div></div>
+<div class="tli"><div class="tli-d">Jun 1947</div><div class="tli-t">Marshall Plan — $13bn to rebuild Western Europe ("dollar imperialism" in Soviet view)</div></div>
+<div class="tli"><div class="tli-d">1947</div><div class="tli-t">Cominform established — USSR coordinates communist parties across Europe</div></div>
+<div class="tli"><div class="tli-d">1948–49</div><div class="tli-t">Berlin Blockade — Stalin blocks all land routes to West Berlin. Western Airlift supplies city for 11 months. Stalin backs down. Berlin and Germany divided permanently.</div></div>
+<div class="tli"><div class="tli-d">1949</div><div class="tli-t">NATO formed (Western defence alliance). USSR tests its own atomic bomb. China becomes communist. Cold War fully established.</div></div>
+</div>
+<h3>Who was to blame?</h3>
+<div class="g2">
+<div class="mc"><h4>Traditional view (blame USSR/Stalin)</h4><ul><li>Stalin broke Yalta promises — rigged Eastern European elections</li><li>Soviet expansion threatened Western Europe</li><li>Cominform used to spread communism</li><li>Berlin Blockade was aggressive act</li></ul></div>
+<div class="mc"><h4>Revisionist view (blame USA)</h4><ul><li>USA used Marshall Plan to extend economic influence</li><li>Atomic bomb caused Stalin to fear encirclement</li><li>Truman Doctrine aggressive language provoked USSR</li><li>USA broke promises about German reparations</li></ul></div>
+</div>
+<div class="kbox">⭐ Post-revisionist view: BOTH superpowers contributed through mutual misunderstanding, fear and self-interest. Neither was solely to blame. Stalin's actions in Eastern Europe were however the most clearly aggressive.</div>
+</div></div>
+
+<!-- T5 CONTAINING COMMUNISM -->
+<div class="ts"><div class="th ch" onclick="togT(this)"><span>🇺🇸</span><h2>5. How Successful was the USA in Containing Communism? (1950–75)</h2><span class="arr">▼</span></div>
+<div class="tb">
+<h3>Policy of Containment</h3>
+<p>The US strategy of preventing the <em>spread</em> of communism to new countries, based on the <strong>Domino Theory</strong> — if one country fell to communism, neighbouring countries would follow.</p>
+<div class="g2">
+<div class="mc"><h4>🇰🇷 Korean War (1950–53)</h4><p>North Korea (communist, backed by USSR/China) invaded South Korea. USA led UN forces. Three years of fighting. Armistice 1953 — Korea divided at 38th parallel as before. <strong>Result: Mixed — stalemate. Communism not defeated but not spread to South.</strong></p></div>
+<div class="mc"><h4>🇨🇺 Cuba (1959–62)</h4><p>1959: Castro's revolution. Cuba became communist 90 miles from USA. Bay of Pigs invasion (1961) — humiliating US failure. Cuban Missile Crisis (1962) — USSR placed nuclear missiles in Cuba; 13-day standoff; Khrushchev backed down. <strong>Result: Cuba remained communist. USA looked weak (Bay of Pigs) but Crisis resolved.</strong></p></div>
+<div class="mc"><h4>🇻🇳 Vietnam War (1955–75)</h4><p>North Vietnam (communist, Ho Chi Minh) vs South Vietnam. USA sent 500,000 troops by 1969. Guerrilla warfare; napalm; My Lai massacre. Public opinion turned against war. Nixon's "Vietnamisation" — gradual withdrawal. 1975: North Vietnam conquered the South. <strong>Result: Failure. USA first ever military defeat. 58,000 Americans died.</strong></p></div>
+<div class="mc"><h4>🚀 Arms Race</h4><p>Both superpowers spent billions on nuclear weapons. MAD (Mutually Assured Destruction) — neither side could fire first. Space race alongside. Détente (relaxation of tensions) from early 1970s — SALT I treaty 1972.</p></div>
+</div>
+<div class="kbox">⭐ Overall assessment: USA was PARTIALLY successful. Prevented spread in Korea and resolved Cuba crisis. Complete failure in Vietnam. Could not prevent communism spreading to China, Cuba, SE Asia. The policy worked better in Europe (NATO, Marshall Plan) than in Asia.</div>
+</div></div>
+
+<!-- T6 USSR EASTERN EUROPE — PAPER 2 TOPIC -->
+<div class="ts"><div class="th ch" onclick="togT(this)"><span>🛡️</span><h2>6. How did the USSR Control Eastern Europe? — <span style="color:#2D6A4F">PAPER 2 TOPIC</span></h2><span class="arr">▼</span></div>
+<div class="tb">
+<div style="background:var(--src-l);border:2px solid var(--src-b);border-radius:9px;padding:11px 14px;margin-bottom:12px;font-size:.86rem;"><strong>📜 This is your Paper 2 prescribed topic.</strong> Sources in the exam will be about Soviet control, the Hungarian Uprising, Prague Spring, or fall of communism. Practise source skills on this topic specifically.</div>
+<h3>Creating satellite states (1945–49)</h3>
+<p>After WW2, Soviet forces occupied Eastern Europe. Stalin gradually installed communist governments:</p>
+<ul><li>Free elections were initially promised (Yalta) but then manipulated</li><li>Non-communist politicians arrested, intimidated or killed</li><li>By 1949 all Eastern European states (Poland, Czechoslovakia, Hungary, Romania, Bulgaria, East Germany) were under communist control</li><li>Known as Stalin's "buffer zone" — protecting USSR from Western attack</li></ul>
+<h3>Methods of Soviet control</h3>
+<div class="g2">
+<div class="mc"><h4>Political control</h4><ul><li>Communist parties installed in each country</li><li>Show trials of opponents (e.g. Rajk in Hungary)</li><li>Secret police (modelled on Soviet KGB)</li><li>Press censorship; propaganda</li></ul></div>
+<div class="mc"><h4>Economic control</h4><ul><li>COMECON (1949) — Eastern European economies tied to USSR</li><li>Resources and goods transferred to USSR</li><li>Soviet-style collectivisation of agriculture</li><li>Heavy industry prioritised over consumer goods</li></ul></div>
+<div class="mc"><h4>Military control</h4><ul><li>Soviet troops stationed across Eastern Europe</li><li>Warsaw Pact (1955) — military alliance under Soviet command</li><li>Cominform (1947) — coordinated communist parties</li></ul></div>
+<div class="mc"><h4>Cultural control</h4><ul><li>Churches restricted or closed</li><li>Education reformed on Soviet lines</li><li>Russian language promoted</li><li>Western culture ("decadent capitalism") banned</li></ul></div>
+</div>
+<h3>The Hungarian Uprising, 1956</h3>
+<div class="imgslot"><strong>IMAGE 1 — Insert here:</strong> Soviet tanks in Budapest, 1956</div>
+<div class="tl">
+<div class="tli"><div class="tli-d">Oct 1956</div><div class="tli-t">Hungarian uprising begins — students and workers protest against Soviet control and Stalinist rule</div></div>
+<div class="tli"><div class="tli-d">Oct 1956</div><div class="tli-t">Imre Nagy becomes Prime Minister — announces free elections, withdrawal from Warsaw Pact, neutrality for Hungary</div></div>
+<div class="tli"><div class="tli-d">4 Nov 1956</div><div class="tli-t">200,000 Soviet troops and 2,500 tanks crush the uprising. 20,000 Hungarians killed. Nagy executed in 1958. Kádár installed as pro-Soviet leader</div></div>
+<div class="tli"><div class="tli-d">After 1956</div><div class="tli-t">West does nothing — USA offers no military help despite Radio Free Europe encouraging rebels</div></div>
+</div>
+<p><strong>Why did the uprising fail?</strong> Soviet military power overwhelming; USA (despite Radio Free Europe broadcasts) offered no military support; Western powers distracted by Suez Crisis; UN did nothing effective.</p>
+<h3>The Prague Spring, 1968</h3>
+<div class="imgslot"><strong>IMAGE 4 — Insert here:</strong> Soviet tanks in Prague, 1968</div>
+<p>Czechoslovak leader <strong>Alexander Dubček</strong> introduced "socialism with a human face" — relaxed censorship, allowed political debate, proposed free elections. August 1968: Soviet/Warsaw Pact forces invade. Dubček removed. <strong>Brezhnev Doctrine</strong> declared: USSR had the right to intervene in any communist country where socialism was threatened.</p>
+<h3>Other challenges to Soviet control</h3>
+<div class="g2">
+<div class="mc"><h4>Berlin Wall (1961)</h4><p>3 million East Germans had fled to the West through Berlin by 1961. Khrushchev ordered a wall built overnight (13 Aug 1961) to stop the flow. Became the ultimate symbol of the Iron Curtain. <strong>Showed Soviet bloc could only be maintained by force.</strong></p></div>
+<div class="mc"><h4>Polish Solidarity (1980–81)</h4><p>Lech Wałęsa led trade union movement. 10 million members. Threatened communist control. General Jaruzelski declared martial law Dec 1981 — not Soviet troops directly, but under Soviet pressure.</p></div>
+</div>
+<h3>Fall of communism (1989)</h3>
+<p>Gorbachev's policies of <em>glasnost</em> (openness) and <em>perestroika</em> (restructuring) signalled USSR would no longer intervene. 1989: peaceful revolutions across Eastern Europe. Berlin Wall fell 9 November 1989. By 1991 USSR itself collapsed.</p>
+<div class="imgslot"><strong>IMAGE 2 — Insert here:</strong> Berlin Wall construction/guards (1961)</div>
+<div class="imgslot"><strong>IMAGE 3 — Insert here:</strong> Political cartoon about Iron Curtain or Soviet domination</div>
+<div class="kbox">⭐ Key theme for Paper 2: Soviet control was maintained through a combination of political manipulation, economic integration, military threat and cultural suppression — but required direct military intervention in Hungary (1956) and Czechoslovakia (1968) whenever countries tried to break free.</div>
+</div></div>
+</div><!-- end csc -->
+
+<!-- DEPTH STUDY: NAZI GERMANY -->
+<div id="dsc" class="sc">
+
+<!-- 8A WEIMAR -->
+<div class="ts"><div class="th dh" onclick="togT(this)"><span>🏛️</span><h2>8A. Was the Weimar Republic Doomed to Fail? (1919–29)</h2><span class="arr">▼</span></div>
+<div class="tb">
+<h3>Creation of the Weimar Republic (1918–19)</h3>
+<p>The Kaiser abdicated on 9 November 1918. A democratic republic was declared. The Weimar Constitution (1919) gave all men and women over 20 the vote. Proportional representation meant many small parties — governments constantly unstable.</p>
+<h3>The "stab in the back" myth</h3>
+<p>Many Germans blamed the new government for surrendering in November 1918 — the <em>Dolchstoßlegende</em> (stab-in-the-back legend). In fact the army had already lost; Ludendorff had requested the armistice. But the myth was powerful propaganda for the right wing and the Nazis.</p>
+<h3>Threats and crises 1919–23</h3>
+<div class="g2">
+<div class="mc"><h4>Left-wing threats</h4><p><strong>Spartacist Revolt (Jan 1919)</strong> — Rosa Luxemburg and Karl Liebknecht led communist uprising in Berlin. Crushed by Freikorps. Both leaders murdered.</p></div>
+<div class="mc"><h4>Right-wing threats</h4><p><strong>Kapp Putsch (Mar 1920)</strong> — Freikorps and nationalist Wolfgang Kapp seized Berlin. Government fled. Collapsed when workers went on general strike.</p></div>
+<div class="mc"><h4>Hyperinflation 1923</h4><p>Germany could not pay reparations. France/Belgium occupied the Ruhr (Jan 1923). Government printed money → hyperinflation. Savings worthless overnight. Middle classes ruined.</p></div>
+<div class="mc"><h4>Munich Putsch (Nov 1923)</h4><p>Hitler and Ludendorff attempted to seize power in Munich. 16 Nazis killed. Hitler arrested, sentenced to 5 years, served 9 months. Wrote <em>Mein Kampf</em> in prison. Decided to pursue power legally instead.</p></div>
+</div>
+<div class="imgslot"><strong>IMAGE 6 — Insert here:</strong> Photograph showing German hyperinflation 1923</div>
+<h3>The Stresemann Era (1923–29)</h3>
+<div class="g2">
+<div class="mc"><h4>Economic recovery</h4><ul><li>Rentenmark replaced worthless currency</li><li>Dawes Plan (1924) — US loans to Germany; reparations rescheduled</li><li>Young Plan (1929) — reparations reduced</li><li>Industrial production recovered; unemployment fell</li></ul></div>
+<div class="mc"><h4>Foreign policy success</h4><ul><li>Locarno Treaties (1925) — Germany accepted western borders; France/Belgium to withdraw</li><li>Germany joined League of Nations (1926)</li><li>Kellogg-Briand Pact (1928) — agreed to renounce war</li></ul></div>
+</div>
+<p><strong>Cultural golden age:</strong> Weimar cinema, cabaret, art (Bauhaus), literature flourished. But conservatives saw this as "moral decay" — gave Nazis another propaganda target.</p>
+<div class="kbox">⭐ Was Weimar doomed? The Republic survived its early crises and appeared stable by 1929. It was the Wall Street Crash — an external event — that truly destroyed it. Without the Depression, Hitler might never have come to power. But the Republic's structural weaknesses (PR, Article 48, weak coalition governments) made it vulnerable.</div>
+</div></div>
+
+<!-- 8B RISE OF NAZIS -->
+<div class="ts"><div class="th dh" onclick="togT(this)"><span>📣</span><h2>8B. Why Did Hitler Dominate Germany by 1934? (1929–34)</h2><span class="arr">▼</span></div>
+<div class="tb">
+<h3>Impact of the Great Depression (1929–33)</h3>
+<p>Wall Street Crash October 1929 → US loans recalled → German economy collapsed. Unemployment reached <strong>6 million by 1932</strong>. Coalition governments collapsed. People lost faith in democracy.</p>
+<h3>Why did people support the Nazis?</h3>
+<div class="g2">
+<div class="mc"><h4>Fear of communism</h4><p>Middle classes and industrialists feared communist revolution. Nazis presented themselves as the only force that could stop it.</p></div>
+<div class="mc"><h4>Hitler's appeal</h4><p>Powerful orator. Offered simple solutions. Promised to restore Germany's greatness. Personal charisma. Scapegoated Jews for all Germany's problems.</p></div>
+<div class="mc"><h4>Nazi propaganda</h4><p>Posters, rallies, radio, film used brilliantly. Joseph Goebbels masterminded campaigns. Promised work, bread, and national pride.</p></div>
+<div class="mc"><h4>Weakness of opponents</h4><p>Communists and Social Democrats refused to cooperate. Conservative politicians (von Papen) thought Hitler could be controlled and used. Weimar democracy discredited.</p></div>
+</div>
+<h3>Hitler's rise to power 1932–34</h3>
+<div class="tl">
+<div class="tli"><div class="tli-d">Jul 1932</div><div class="tli-t">Nazis win 37.4% of the vote — largest party in Reichstag but not a majority. Hitler demands chancellorship. Hindenburg refuses.</div></div>
+<div class="tli"><div class="tli-d">Nov 1932</div><div class="tli-t">Nazi vote falls to 33% — party losing momentum. Von Papen and Hindenburg make fatal miscalculation.</div></div>
+<div class="tli"><div class="tli-d">30 Jan 1933</div><div class="tli-t">Hitler appointed Chancellor by President Hindenburg. Von Papen plans to control him. "We've hired him."</div></div>
+<div class="tli"><div class="tli-d">27 Feb 1933</div><div class="tli-t">Reichstag Fire — blamed on communists (Marinus van der Lubbe arrested). Hitler uses it to justify emergency powers. Decree for the Protection of the People passed.</div></div>
+<div class="tli"><div class="tli-d">5 Mar 1933</div><div class="tli-t">Election — Nazis win 44% despite intimidation by SA. Still not majority.</div></div>
+<div class="tli"><div class="tli-d">23 Mar 1933</div><div class="tli-t">Enabling Act — gives Hitler power to govern by decree for 4 years without consulting Reichstag. Passed 444–94. Democracy legally ended.</div></div>
+<div class="tli"><div class="tli-d">30 Jun 1934</div><div class="tli-t">Night of the Long Knives — SS murders SA leadership (Röhm) and other opponents (von Schleicher). Hitler eliminates rivals; army loyalty secured.</div></div>
+<div class="tli"><div class="tli-d">2 Aug 1934</div><div class="tli-t">Hindenburg dies. Hitler combines President and Chancellor roles. Army swears personal oath to Hitler. He becomes Führer.</div></div>
+</div>
+<div class="kbox">⭐ Key argument: Hitler came to power through a combination of the Depression, Nazi propaganda, his personal appeal, the weakness of opponents, and the miscalculation of conservatives. He did not "seize" power — he was appointed legally. But he then used legal means to destroy democracy.</div>
+</div></div>
+
+<!-- 8C NAZI CONTROL -->
+<div class="ts"><div class="th dh" onclick="togT(this)"><span>👁️</span><h2>8C. How Effectively did the Nazis Control Germany? (1933–45)</h2><span class="arr">▼</span></div>
+<div class="tb">
+<h3>Methods of control</h3>
+<div class="g2">
+<div class="mc"><h4>Terror</h4><ul><li><strong>SS</strong> (Himmler) — elite force, ran concentration camps</li><li><strong>Gestapo</strong> — secret police; used informers; 160,000 arrested 1933–39</li><li><strong>Concentration camps</strong> — Dachau opened 1933; political prisoners</li><li>Courts controlled; judges swore loyalty to Hitler</li></ul></div>
+<div class="mc"><h4>Propaganda</h4><ul><li><strong>Goebbels</strong> — Minister of Propaganda</li><li>Cheap "People's Receiver" radios — 70% of homes by 1939</li><li>Nazi films (Triumph of the Will — Riefenstahl)</li><li>Newspapers censored; only pro-Nazi content</li><li>Nuremberg Rallies — mass spectacle of loyalty</li></ul></div>
+<div class="mc"><h4>Legal and political control</h4><ul><li>All other political parties banned by July 1933</li><li>Trade unions abolished — replaced by DAF (German Labour Front)</li><li>Federal states abolished — one centralised Nazi state</li><li>Civil service purged of Jews and opponents</li></ul></div>
+<div class="mc"><h4>The churches</h4><ul><li>Concordat (1933) — Catholic Church promised independence if it stayed out of politics</li><li>Protestant churches: "German Christians" movement created</li><li>Confessing Church (Niemöller) — resisted but weak</li><li>Gradually increased pressure on churches after 1937</li></ul></div>
+</div>
+<h3>Economic policy</h3>
+<ul><li>Schacht (Economics Minister) — massive public works (Autobahnen), cut unemployment from 6m to 1.7m by 1936</li><li>Four Year Plan (1936) — Göring; rearmament; economy geared for war</li><li>Unemployment virtually eliminated by 1938 — but partly through conscription and removing women/Jews from workforce</li></ul>
+<div class="kbox">⭐ How effective? Very effective at suppressing opposition and maintaining the appearance of loyalty. Terror and propaganda together created a society where most people did not openly dissent. But private grumblings were widespread, and effectiveness diminished after 1942 when the war turned against Germany.</div>
+</div></div>
+
+<!-- 8D LIFE IN NAZI GERMANY -->
+<div class="ts"><div class="th dh" onclick="togT(this)"><span>👥</span><h2>8D. What was it Like to Live in Nazi Germany? (1933–45)</h2><span class="arr">▼</span></div>
+<div class="tb">
+<div class="g2">
+<div class="mc"><h4>Women — 3 Ks</h4><p><em>Kinder, Küche, Kirche</em> (children, kitchen, church). Women encouraged to stay at home and have children. <strong>Mother's Cross</strong> awarded — bronze (4 children), silver (6), gold (8). Women removed from professions. Contradicted by WW2 — women needed in war economy.</p></div>
+<div class="mc"><h4>Young people</h4><p><strong>Hitler Youth</strong> (boys) and <strong>League of German Maidens</strong> (girls). Physical training, ideology, loyalty to Hitler. By 1939 membership compulsory. School curriculum nazified — history rewritten, racial science taught. Teachers vetted for loyalty.</p></div>
+</div>
+<div class="imgslot"><strong>IMAGE 5 — Insert here:</strong> Nazi propaganda poster about Hitler Youth</div>
+<div class="imgslot"><strong>IMAGE 8 — Insert here:</strong> Nazi propaganda image about women's roles</div>
+<h3>Anti-Semitism</h3>
+<div class="tl">
+<div class="tli"><div class="tli-d">1933</div><div class="tli-t">Boycott of Jewish businesses. Jews expelled from civil service and professions</div></div>
+<div class="tli"><div class="tli-d">1935</div><div class="tli-t">Nuremberg Laws — Jews stripped of citizenship; marriage between Jews and non-Jews banned</div></div>
+<div class="tli"><div class="tli-d">9–10 Nov 1938</div><div class="tli-t">Kristallnacht ("Night of Broken Glass") — 7,500 Jewish shops destroyed, 400 synagogues burned, 91 Jews killed, 30,000 sent to concentration camps</div></div>
+<div class="tli"><div class="tli-d">1941–45</div><div class="tli-t">The Holocaust — "Final Solution." Wannsee Conference Jan 1942 planned systematic murder. Six death camps in occupied Poland. 6 million Jews murdered.</div></div>
+</div>
+<div class="imgslot"><strong>IMAGE 7 — Insert here:</strong> Photograph of Kristallnacht aftermath, November 1938</div>
+<h3>Persecution of minorities</h3>
+<ul><li>Roma and Sinti — 500,000 murdered in Holocaust</li><li>Disabled people — T4 programme of "euthanasia"; 200,000 murdered</li><li>Homosexuals — sent to concentration camps; pink triangle</li><li>Political opponents — communists, socialists, trade unionists</li></ul>
+<h3>Resistance and opposition</h3>
+<div class="g2">
+<div class="mc"><h4>Youth resistance</h4><p><strong>Edelweiss Pirates</strong> — working class teenage groups; distributed leaflets, attacked Hitler Youth patrols. Some executed 1944.<br><strong>White Rose</strong> (Sophie and Hans Scholl) — Munich students; distributed anti-Nazi leaflets 1942–43. Guillotined February 1943.</p></div>
+<div class="mc"><h4>Military resistance</h4><p><strong>July Plot (1944)</strong> — Colonel Claus von Stauffenberg placed bomb at Hitler's headquarters (Operation Valkyrie). Hitler survived. 5,000 executed in reprisals including Rommel.</p></div>
+</div>
+<div class="kbox">⭐ Key theme for Paper 4: Assess HOW SIGNIFICANT particular aspects were. E.g. "How significant was propaganda in maintaining Nazi control?" — compare it to terror, economic success, and the removal of opposition. Significance = impact + scale + duration.</div>
+</div></div>
+
+</div><!-- end dsc -->
+</div><!-- end topics -->
+
+<!-- FLASHCARDS -->
+<div id="flashcards" class="tc">
+<div class="fc-ctrls">
+<button class="fc-fb on" onclick="fcFilt('all',this)">All</button>
+<button class="fc-fb" onclick="fcFilt('core',this)" style="color:var(--core)">🌍 Core</button>
+<button class="fc-fb" onclick="fcFilt('ussr',this)" style="color:var(--src)">🛡️ USSR/P2</button>
+<button class="fc-fb" onclick="fcFilt('weimar',this)" style="color:var(--depth)">🏛️ Weimar</button>
+<button class="fc-fb" onclick="fcFilt('nazis',this)" style="color:var(--depth)">🇩🇪 Nazi Rise</button>
+<button class="fc-fb" onclick="fcFilt('control',this)" style="color:var(--depth)">👁️ Nazi Control</button>
+<button class="fc-fb" onclick="fcFilt('life',this)" style="color:var(--depth)">👥 Nazi Life</button>
+<span class="fc-ct" id="fcCt">Card 1 of 120</span>
+</div>
+<div class="fc-prog"><div class="fc-bar" id="fcBar"></div></div>
+<p class="fc-hint">👆 Click to reveal answer</p>
+<div class="fc-wrap">
+<div class="fc-card" id="fcCard" onclick="fcFlip()">
+<div class="fcf fc-fr"><div class="ftop" id="fcTop">Core Content</div><div class="fq" id="fcQ">Loading...</div></div>
+<div class="fcf fc-bk"><div class="fa" id="fcA">Loading...</div></div>
+</div>
+</div>
+<div class="fcnav">
+<button class="fcprev" onclick="fcPrev()" id="fcPB">← Prev</button>
+<button class="fcnext" onclick="fcNext()" id="fcNB">Next →</button>
+</div>
+</div>
+
+<!-- QUIZ -->
+<div id="quiz" class="tc">
+<div class="quiz-top">
+<button class="qtb on" onclick="startQ('all',this)">⭐ All topics</button>
+<button class="qtb" onclick="startQ('core',this)">🌍 Core Content</button>
+<button class="qtb" onclick="startQ('ussr',this)">🛡️ USSR/P2</button>
+<button class="qtb" onclick="startQ('germany',this)">🇩🇪 Nazi Germany</button>
+</div>
+<div id="quizArea"></div>
+</div>
+
+<!-- EXAM PRACTICE -->
+<div id="practice" class="tc">
+<div class="ep-nav">
+<button class="epb on" onclick="showEP('p1-sc',this)">📝 Paper 1</button>
+<button class="epb" onclick="showEP('p2-sc',this)">📜 Paper 2</button>
+<button class="epb" onclick="showEP('p4-sc',this)">📖 Paper 4</button>
+<button class="epb" onclick="showEP('tech-sc',this)">💡 Technique</button>
+</div>
+
+<div id="p1-sc" class="epsc on"></div>
+<div id="p2-sc" class="epsc"></div>
+<div id="p4-sc" class="epsc"></div>
+<div id="tech-sc" class="epsc">
+<div class="tbox">
+<h3>📝 Paper 1 — Structured Question Technique</h3>
+<div class="g2">
+<div class="mc"><h4 style="color:var(--core)">(a) Describe… [4 marks]</h4><p>Give <strong>4 specific factual points</strong>. No explanation needed — just accurate, precise facts. No waffle. Each point = 1 mark.<br><br><em>E.g. "Describe the main terms of the Treaty of Versailles."</em></p><p style="margin-top:6px">✅ "Germany's army was limited to 100,000 men" — scores 1 mark.<br>❌ "Germany was punished badly" — too vague, scores 0.</p></div>
+<div class="mc"><h4 style="color:var(--core)">(b) Explain why… [6 marks]</h4><p>Give <strong>2–3 explained reasons</strong>. Each reason needs: the point + explanation of HOW/WHY it caused the outcome. Use "because", "therefore", "this meant that".<br><br>Two well-explained reasons (L3) = 5–6 marks.<br>Three unexplained points = 2–3 marks at best.</p></div>
+<div class="mc"><h4 style="color:var(--core)">(c) How far… [10 marks]</h4><p><strong>Argue BOTH sides</strong> then make a clear judgement. Structure:<br>1. Intro with thesis (agree/disagree "to a large extent")<br>2. Paragraph FOR the statement (2–3 points)<br>3. Paragraph AGAINST (2–3 alternative factors)<br>4. Conclusion — sustained judgement, not just a list</p></div>
+<div class="mc"><h4 style="color:var(--core)">Timing Paper 1</h4><p>2 hours for 3 questions (2 Core + 1 Depth Study). Each question = approx 40 mins.<br>(a) = ~5 mins<br>(b) = ~12 mins<br>(c) = ~20 mins<br>Leave 3 mins to check each question.</p></div>
+</div>
+</div>
+<div class="tbox">
+<h3>📜 Paper 2 — Source-Based Question Technique</h3>
+<div class="g2">
+<div class="mc"><h4 style="color:var(--src)">What can you learn? [5 marks]</h4><p>Make <strong>inferences</strong> from the source — go beyond what it literally says. Support each inference with a quote or reference to the source. Add own knowledge to contextualise.<br><br>✅ "Source A suggests the Soviet response was brutal, as it states '…'. This is supported by the fact that 20,000 Hungarians were killed."</p></div>
+<div class="mc"><h4 style="color:var(--src)">Does Source B support Source C? [6 marks]</h4><p>Identify ONE way they agree and ONE way they differ (if they do). Quote from BOTH sources. Explain why they might differ (provenance — who wrote it, when, why).</p></div>
+<div class="mc"><h4 style="color:var(--src)">How useful is Source D? [8 marks]</h4><p>Consider: <strong>Content</strong> (what it tells you) + <strong>Provenance</strong> (who, when, why written — purpose, reliability). A source can be useful even if biased — its bias tells you something.<br><br>Structure: Content useful because... However, its usefulness is limited because... (provenance).</p></div>
+<div class="mc"><h4 style="color:var(--src)">How far do sources support view X? [10 marks]</h4><p>Systematic analysis of ALL sources. Group: sources that SUPPORT the view vs sources that CHALLENGE it. Use your own knowledge to evaluate the sources. Conclude with a clear judgement about how far the sources support the view.<br><br>Don't just describe sources — EVALUATE them.</p></div>
+</div>
+</div>
+<div class="tbox">
+<h3>📖 Paper 4 — Alternative to Coursework Technique (2024 format)</h3>
+<div class="g2">
+<div class="mc"><h4 style="color:var(--depth)">(a) Write an account of… [15 marks]</h4><p>A <strong>structured narrative</strong> showing how events developed over time. Must show <strong>causal linkage</strong> — not just a list of events but how one led to another.<br><br>Structure: Each paragraph = event → consequence → link to next event. Use phrases like "This meant that…", "As a result of this…", "This led to…"<br><br>Aim for ~3–4 well-linked paragraphs.</p></div>
+<div class="mc"><h4 style="color:var(--depth)">(b) Discuss the significance/impact of… [25 marks]</h4><p>An <strong>analytical essay</strong> evaluating significance from multiple angles. Use HUDDLESTON framework or consider:<br>• Scale (how many people affected?)<br>• Duration (short or long-term impact?)<br>• Depth (how profoundly did it change things?)<br>• Causation (did it cause other events?)<br>• Counterfactual (what if it hadn't happened?)<br><br>Must reach a sustained judgement on significance.</p></div>
+</div>
+<p style="font-size:.84rem;margin-top:10px"><strong>Timing Paper 4:</strong> 1 hour. (a) = ~20 mins. (b) = ~35 mins. 5 mins planning for each.</p>
+</div>
+</div>
+</div><!-- end tech-sc -->
+
+<!-- SOURCE SKILLS -->
+<div id="sources" class="tc">
+<div style="background:var(--src-l);border:2px solid var(--src-b);border-radius:var(--r);padding:14px 16px;margin-bottom:16px;">
+<strong style="color:#1A5C3A">📜 Paper 2 — Prescribed Topic: How did the USSR Control Eastern Europe?</strong>
+<p style="font-size:.85rem;margin-top:5px">The following sources provide practice for Paper 2 source analysis. Sources A–E are text sources (written by me — historically accurate). Images 1–4 (when you provide them) should be inserted at the marked slots. Each source is followed by practice questions in exam format.</p>
+</div>
+
+<div class="src-card">
+<div class="src-hd"><h3>Source A — Winston Churchill, "Iron Curtain" speech, March 1946</h3></div>
+<div class="src-bd">
+<div class="src-txt">"From Stettin in the Baltic to Trieste in the Adriatic, an iron curtain has descended across the Continent. Behind that line lie all the capitals of the ancient states of Central and Eastern Europe — Warsaw, Berlin, Prague, Vienna, Budapest, Belgrade, Bucharest and Sofia. All these famous cities and the populations around them lie in what I must call the Soviet sphere, and all are subject, in one form or another, not only to Soviet influence but to a very high and in some cases increasing measure of control from Moscow."
+<div class="src-attr">— Winston Churchill, former British Prime Minister, speaking at Westminster College, Fulton, Missouri, USA, March 1946</div>
+</div>
+<div class="src-q">Practice questions: <span class="src-mk">[5 marks]</span></div>
+<p style="font-size:.86rem"><strong>(a)</strong> What can you learn from Source A about Soviet control of Eastern Europe?</p>
+<button class="msbtn" onclick="toggleMS('msA')">Show mark scheme</button>
+<div class="msbox" id="msA"><div class="mslbl">✓ Mark scheme guidance</div>Award marks for inferences (not just copying): e.g. "Source A suggests that Soviet control was extensive, covering all of Eastern Europe's capital cities (supported by the list: Warsaw, Berlin, Prague…)." / "Soviet influence was not uniform — Churchill says 'in one form or another' and 'increasing', suggesting it varied by country and was still developing in 1946." / Use own knowledge: Churchill was a fierce anti-communist; this speech helped trigger the Cold War; Stalin dismissed it as "warmongering."
+Level 1 (1–2): Describes source content.
+Level 2 (3–4): Makes supported inferences.
+Level 3 (5): Inference + contextual knowledge to evaluate.</div>
+</div></div>
+
+<div class="src-card">
+<div class="src-hd"><h3>Source B — Hungarian student, personal account, November 1956</h3></div>
+<div class="src-bd">
+<div class="src-txt">"We had been listening to Radio Free Europe for weeks. The Americans spoke of 'rollback' — they would help us push the Soviets back. We believed them. On the night of November 4th, when the tanks came, we looked to the sky for American aircraft. None came. We were fighting with bottles and handguns against T-54 tanks. By morning, over two hundred of my friends were dead. We had been abandoned."
+<div class="src-attr">— Account by a Hungarian university student who participated in the 1956 uprising, recorded by a Western journalist in Vienna, December 1956</div>
+</div>
+<div class="src-q">Practice questions: <span class="src-mk">[6 marks]</span></div>
+<p style="font-size:.86rem"><strong>(b)</strong> Does Source B support the evidence of Source A about Soviet control of Eastern Europe? Explain your answer using both sources.</p>
+<button class="msbtn" onclick="toggleMS('msB')">Show mark scheme</button>
+<div class="msbox" id="msB"><div class="mslbl">✓ Mark scheme guidance</div>Support: Both suggest Soviet control was enforced by overwhelming military force against civilian populations / Both imply populations were not free. Difference: Source A is a general political overview (Churchill, outsider, 1946) while Source B is a personal eyewitness account of one specific event (1956). Source B adds detail about the FAILURE of Western promises — Radio Free Europe had encouraged rebels but USA did not intervene. This goes beyond what Source A covers.
+Award up to 3 marks for similarities, up to 3 for differences. Quote from BOTH sources.</div>
+</div></div>
+
+<div class="src-card">
+<div class="src-hd"><h3>Source C — Soviet government statement on the Hungarian crisis, November 1956</h3></div>
+<div class="src-bd">
+<div class="src-txt">"At the request of the Hungarian government, Soviet armed forces have entered Budapest to restore order and to protect the Hungarian people from the fascist and counter-revolutionary gangs that have been unleashed against the workers and peasants of Hungary by Western imperialist powers. The Soviet Union is fulfilling its fraternal duty to the Hungarian working class and will not permit the clock of history to be turned back."
+<div class="src-attr">— Official statement issued by the Soviet government, Pravda (official Soviet newspaper), 5 November 1956</div>
+</div>
+<div class="src-q">Practice questions: <span class="src-mk">[8 marks]</span></div>
+<p style="font-size:.86rem"><strong>(c)</strong> How useful is Source C as evidence of why the USSR sent troops into Hungary in 1956?</p>
+<button class="msbtn" onclick="toggleMS('msC')">Show mark scheme</button>
+<div class="msbox" id="msC"><div class="mslbl">✓ Mark scheme guidance</div>Content: Useful — shows official Soviet justification: protecting Hungary from "fascist gangs" at government request; framed as socialist duty. Purpose/Provenance: Published in Pravda (official Soviet propaganda organ) — therefore we must question its reliability. It tells us what the USSR WANTED THE WORLD TO BELIEVE, which is itself historically valuable. It does NOT tell us the real reasons (fear of losing a satellite state; Brezhnev Doctrine logic; precedent for other Eastern European countries). Own knowledge: Imre Nagy had announced withdrawal from Warsaw Pact — the real Soviet fear. The "request" was from the puppet government installed by Moscow, not Nagy's legitimate government.
+L1 (1–2): Vague utility, no provenance.
+L2 (3–5): Content OR provenance analysis.
+L3 (6–8): Both content AND provenance, supported by own knowledge.</div>
+</div></div>
+
+<div class="src-card">
+<div class="src-hd"><h3>Source D — Alexander Dubček, interview, 1989</h3></div>
+<div class="src-bd">
+<div class="src-txt">"In 1968 we were not trying to leave the socialist camp. We simply wanted to give socialism a human face — to allow a free press, to permit genuine political debate, to let our people breathe. But for Brezhnev, any loosening of control was an existential threat. He could not permit even 'socialism with a human face' to exist, because if Czechoslovakia could reform communism, every other country in the bloc might try. We were crushed not because we threatened the USSR militarily, but because we threatened it politically — as an idea."
+<div class="src-attr">— Alexander Dubček, former First Secretary of the Czechoslovak Communist Party, speaking in an interview following the Velvet Revolution, November 1989</div>
+</div>
+<div class="src-q">Practice questions: <span class="src-mk">[10 marks]</span></div>
+<p style="font-size:.86rem"><strong>(d)</strong> "The USSR controlled Eastern Europe primarily through military force." How far do Sources A–D support this view?</p>
+<button class="msbtn" onclick="toggleMS('msD')">Show mark scheme</button>
+<div class="msbox" id="msD"><div class="mslbl">✓ Mark scheme guidance</div>SUPPORT (military force): Source A — Iron Curtain speech, military presence implied. Source B — Soviet T-54 tanks crushing Budapest uprising; overwhelming military superiority. Source C — Soviet troops sent "to restore order."
+CHALLENGE (not just military): Source D — Dubček argues Soviet control was also about political/ideological control; they crushed Czechoslovakia because it threatened communist ideology, not just out of military calculation. COMECON economic control, Cominform political coordination, propaganda — other methods not shown in sources.
+Own knowledge to evaluate: Warsaw Pact gave permanent military presence; BUT political control (show trials, Cominform, installed puppet governments) was equally important BEFORE direct military interventions. Military force was the last resort — political and economic methods came first.
+L1 (1–3): Describes sources without analysis.
+L2 (4–6): Uses sources to support/challenge but limited cross-referencing.
+L3 (7–8): Cross-references sources AND uses own knowledge.
+L4 (9–10): Systematic analysis of all sources, evaluates provenance, reaches sustained judgement.</div>
+</div></div>
+
+<div class="imgslot"><strong>IMAGE 3 — Insert here:</strong> Political cartoon about Iron Curtain / Soviet domination of Eastern Europe. Add a source attribution label and a practice question beneath it (e.g. "How useful is this cartoon as evidence of attitudes to Soviet control in Eastern Europe?")</div>
+<div class="imgslot"><strong>IMAGE 2 — Insert here:</strong> Photograph of Berlin Wall construction/guards (1961). Add a source attribution and practice question: "What can you learn from this photograph about Soviet control of Eastern Europe?"</div>
+</div><!-- end sources -->
+
+<!-- KEY TERMS -->
+<div id="keywords" class="tc">
+<input class="kwsb" type="text" placeholder="🔍 Search key terms..." id="kwSearch" oninput="renderKW()">
+<div class="kwg" id="kwGrid"></div>
+<div class="kwnone" id="kwNone" style="display:none">No terms found.</div>
+</div>
+<script>
+const cards=[
+{t:'core',q:'What were the main terms of the Treaty of Versailles?',a:'BRAT:\nBlame — Article 231 (War Guilt Clause)\nReparations — £6.6 billion\nArmy — 100,000 men max, no air force\nTerritory — 13% land lost (Alsace-Lorraine, Polish Corridor)'},
+{t:'core',q:'Who were the Big Three at Paris Peace Conference?',a:'Wilson (USA) — self-determination, Fourteen Points, fair peace\nLloyd George (Britain) — moderate peace, keep German trade\nClemenceau (France) — maximum punishment, protect France'},
+{t:'core',q:'Why did Germans call the Treaty a "diktat"?',a:'Germany was not invited to negotiate — the terms were simply presented and Germany had to sign or face resumed war. "Diktat" = dictated peace.'},
+{t:'core',q:'Why was the League of Nations weak from the start?',a:'USA never joined (Senate rejected 1920)\nNo army of its own\nDecisions required unanimity — one veto blocked everything\nGermany and USSR excluded initially\nBritain and France had conflicting interests'},
+{t:'core',q:'What happened during the Manchurian Crisis (1931)?',a:'Japan invaded Manchuria. League condemned Japan and sent the Lytton Commission. Japan simply left the League in 1933. Exposed the League\'s fundamental weakness.'},
+{t:'core',q:'What was the Abyssinian Crisis (1935-36)?',a:'Italy invaded Abyssinia. Sanctions imposed but OIL excluded. Britain/France secretly signed Hoare-Laval Pact giving Italy most of Abyssinia. Complete failure — Mussolini then allied with Hitler.'},
+{t:'core',q:'What were Hitler\'s foreign policy aims?',a:'1. Destroy the Treaty of Versailles\n2. Unite all German-speaking peoples (Anschluss, Sudetenland)\n3. Gain Lebensraum in Eastern Europe\n4. Defeat communism/USSR\n5. Restore German greatness'},
+{t:'core',q:'What was the Munich Agreement (September 1938)?',a:'Britain and France gave Hitler the Sudetenland in exchange for his promise of no further demands. Chamberlain declared "Peace for our time." A fatal miscalculation.'},
+{t:'core',q:'What was the Nazi-Soviet Pact (August 1939)?',a:'Germany and USSR agreed not to attack each other and to divide Poland. Freed Hitler to invade Poland without fear of a two-front war. WW2 started within a week.'},
+{t:'core',q:'Why did Britain follow a policy of appeasement?',a:'Fear of another war after WW1\nBelieved Hitler\'s demands were reasonable\nCould not afford rearmament\nFeared communism more than Nazism\nBritish Empire hard to defend on multiple fronts'},
+{t:'core',q:'What were the key events of Cold War origins (1945-49)?',a:'Yalta (Feb 1945): agreed free elections, dividing Germany\nPotsdam (Jul 1945): Truman more hostile\nIron Curtain speech (Churchill, 1946)\nTruman Doctrine (1947): support for Greece/Turkey\nMarshall Plan (1947): $13bn to rebuild W. Europe\nBerlin Blockade (1948-49): 11-month airlift; Stalin backed down'},
+{t:'core',q:'Who was to blame for the Cold War?',a:'Traditional: USSR/Stalin — broke Yalta promises, rigged elections, Berlin Blockade.\nRevisionist: USA — atomic bomb alarmed Stalin, Marshall Plan = dollar imperialism.\nPost-revisionist: BOTH — mutual misunderstanding and fear.'},
+{t:'core',q:'What was the Korean War (1950-53)?',a:'N. Korea invaded S. Korea. USA led UN forces. Three years of fighting. Armistice 1953 — Korea divided at 38th parallel as before. Result: stalemate. 54,000 US soldiers died.'},
+{t:'core',q:'What happened during the Cuban Missile Crisis (1962)?',a:'USSR placed nuclear missiles in Cuba. USA discovered them. 13-day standoff. Khrushchev backed down — missiles removed in exchange for US promise not to invade Cuba.'},
+{t:'core',q:'Why did the USA fail in Vietnam?',a:'Guerrilla warfare neutralised US superior firepower\nUS public opinion turned against war\nHo Chi Minh had genuine popular support\nVietnamisation failed\nFirst ever US military defeat; 58,000 Americans died'},
+{t:'ussr',q:'What methods did the USSR use to control Eastern Europe?',a:'Political: installed communist governments, show trials, secret police\nEconomic: COMECON (1949) tied economies to USSR\nMilitary: Warsaw Pact (1955); Soviet troops stationed across region\nCultural: censorship, propaganda, church restrictions'},
+{t:'ussr',q:'What was the Cominform (1947)?',a:'Communist Information Bureau — coordinated Eastern European communist parties to ensure they followed Moscow. Yugoslavia\'s Tito refused and was expelled 1948.'},
+{t:'ussr',q:'What was COMECON (1949)?',a:'Soviet-led economic organisation binding Eastern European economies to USSR. Resources transferred to USSR. Countries had to trade within the Soviet bloc.'},
+{t:'ussr',q:'What caused the Hungarian Uprising of 1956?',a:'Anger at Soviet exploitation\nDe-Stalinisation raised hopes of reform\nRadio Free Europe encouraged hopes of Western support\nNew leader Imre Nagy promised reforms and free elections'},
+{t:'ussr',q:'What was the outcome of the Hungarian Uprising?',a:'200,000 Soviet troops and 2,500 tanks crushed the uprising. 20,000 Hungarians killed. Nagy executed 1958. Kadar installed as pro-Soviet leader. The West did nothing.'},
+{t:'ussr',q:'What was the Prague Spring (1968)?',a:'Dubcek introduced "socialism with a human face" — relaxed censorship, allowed political debate. August 1968: Warsaw Pact forces invaded. Dubcek removed. Brezhnev Doctrine declared.'},
+{t:'ussr',q:'What was the Brezhnev Doctrine?',a:'The USSR\'s declared right to intervene militarily in any socialist country where communism was threatened. Announced after Prague Spring (1968). Abandoned by Gorbachev by 1989.'},
+{t:'ussr',q:'Why was the Berlin Wall built in 1961?',a:'By 1961 3 million East Germans had fled West through Berlin. This brain drain was economically devastating. Wall built overnight 13 August 1961. Became the ultimate symbol of Soviet oppression.'},
+{t:'ussr',q:'What was Polish Solidarity (1980-81)?',a:'Trade union led by Lech Walesa. Grew to 10 million members. Demanded free trade unions and press freedom. Martial law declared Dec 1981. Solidarity survived underground, winning free elections in 1989.'},
+{t:'ussr',q:'Why did communism fall in Eastern Europe in 1989?',a:'Gorbachev\'s reforms — USSR would no longer intervene\nEconomic failures across the Eastern bloc\nFree elections in Poland (1989)\nHungary opened border with Austria\n9 November 1989: Berlin Wall fell\nPeaceful revolutions across Eastern Europe'},
+{t:'weimar',q:'What were the main weaknesses of the Weimar Constitution?',a:'Proportional representation — many small parties, unstable coalitions\nArticle 48 — President could rule by emergency decree\nExtremist parties (Nazis, Communists) got Reichstag seats'},
+{t:'weimar',q:'What was the Spartacist Revolt (1919)?',a:'Communist uprising in Berlin led by Rosa Luxemburg and Karl Liebknecht. Crushed by the Freikorps. Both leaders murdered. Showed Weimar relying on dangerous right-wing paramilitaries.'},
+{t:'weimar',q:'What was the Kapp Putsch (1920)?',a:'Right-wing nationalist Wolfgang Kapp and Freikorps seized Berlin. Collapsed when workers went on general strike. Showed right-wing threat but also working-class support for democracy.'},
+{t:'weimar',q:'What caused hyperinflation in 1923?',a:'Germany failed to pay reparations. France/Belgium occupied the Ruhr. Government ordered passive resistance. Printed money to pay workers. By November 1923 a loaf of bread cost billions of marks.'},
+{t:'weimar',q:'What was the Munich Putsch (November 1923)?',a:'Hitler attempted to seize power in Munich. 16 Nazis killed. Hitler arrested, served 9 months, wrote Mein Kampf. Key lesson: pursue power LEGALLY through elections, not revolution.'},
+{t:'weimar',q:'What were Stresemann\'s achievements?',a:'Economic: Rentenmark stabilised currency; Dawes Plan (1924) US loans; Young Plan (1929)\nForeign policy: Locarno Treaties (1925); joined League of Nations (1926)\nResult: Golden Twenties 1924-29'},
+{t:'nazis',q:'What impact did the Wall Street Crash have on Germany?',a:'US loans recalled. Unemployment rose from 1.3m (1929) to 6m (1932). Coalition governments collapsed. People lost faith in democracy. Nazi and Communist votes soared.'},
+{t:'nazis',q:'Why did people vote for the Nazi Party?',a:'Fear of communism\nHitler\'s powerful oratory and personal appeal\nNazi propaganda — simple scapegoats, promises of national greatness\nDepression caused genuine desperation\nConservatives thought Hitler could be controlled'},
+{t:'nazis',q:'How did Hitler become Chancellor in January 1933?',a:'After Nazis won 37.4% (July 1932), Hindenburg refused Hitler chancellorship. Nazi vote fell November 1932. Von Papen and Hindenburg appointed Hitler Chancellor 30 Jan 1933, planning to control him. Fatal miscalculation.'},
+{t:'nazis',q:'What was the Enabling Act (March 1933)?',a:'Passed 444-94. Gave Hitler power to govern by decree for 4 years without the Reichstag. The LEGAL end of democracy. Hitler now had dictatorial powers.'},
+{t:'nazis',q:'What was the Night of the Long Knives (June 1934)?',a:'SS murdered SA leadership (Ernst Rohm) and other rivals. Hitler eliminated internal opposition and secured army support. Showed Hitler would kill rivals ruthlessly.'},
+{t:'nazis',q:'How did Hitler become Fuhrer in August 1934?',a:'Hindenburg died 2 August 1934. Hitler combined Chancellor and President roles. The army swore a personal oath of loyalty to Hitler. The last legal constraint removed.'},
+{t:'control',q:'What were the main methods of Nazi terror?',a:'SS (Himmler) — ran security and concentration camps\nGestapo — secret police; network of informers; 160,000 arrested 1933-39\nConcentration camps (Dachau 1933)\nPeople\'s Courts — judges sworn to Hitler'},
+{t:'control',q:'How did Goebbels use propaganda?',a:'"People\'s Receiver" radios: cheap, 70% of homes by 1939\nCensorship: only pro-Nazi content permitted\nFilm: Triumph of the Will (Riefenstahl)\nNuremberg Rallies: mass spectacle of unity\nBooks burned May 1933'},
+{t:'control',q:'How did Nazi economic policy reduce unemployment?',a:'Rearmament (secret until 1935)\nPublic works: Autobahnen, public buildings\nConscription reintroduced 1935\nWomen and Jews pushed out of workforce\nUnemployment: 6m (1932) to near zero (1938)'},
+{t:'life',q:'What was Nazi policy towards women?',a:'Kinder (children), Kuche (kitchen), Kirche (church). Women encouraged to have large families — Mother\'s Cross awards. Removed from professions. Contradicted by WW2 need for female labour.'},
+{t:'life',q:'How were young people indoctrinated?',a:'Hitler Youth (boys) and League of German Maidens (girls) — compulsory from 1939\nPhysical training, ideology, loyalty to Hitler\nSchools: curriculum nazified; racial science, rewritten history'},
+{t:'life',q:'What were the Nuremberg Laws (1935)?',a:'1. Jews stripped of German citizenship\n2. Marriage or sex between Jews and non-Jews banned\nBeginning of systematic legal persecution.'},
+{t:'life',q:'What was Kristallnacht (9-10 November 1938)?',a:'"Night of Broken Glass": 7,500 Jewish shops smashed, 400 synagogues burned, 91 Jews killed, 30,000 arrested and sent to concentration camps.'},
+{t:'life',q:'What was the Holocaust?',a:'From 1941, systematic murder of Jews. Wannsee Conference (Jan 1942) coordinated the "Final Solution." Six death camps in occupied Poland. 6 million Jews murdered. Also 500,000 Roma, 200,000 disabled people.'},
+{t:'life',q:'Who were the White Rose and Edelweiss Pirates?',a:'White Rose: Munich students (Sophie and Hans Scholl) distributed anti-Nazi leaflets 1942-43. Guillotined Feb 1943.\nEdelweiss Pirates: teens who rejected Hitler Youth; attacked HY patrols; 12 hanged in Cologne 1944.'},
+{t:'life',q:'What was the July Plot (Operation Valkyrie, 1944)?',a:'Colonel von Stauffenberg placed bomb at Hitler\'s headquarters on 20 July 1944. Hitler survived. 5,000 executed in reprisals including Rommel. Showed significant military opposition but too late.'},
+];
+
+const quizQ=[
+{t:'core',q:'What was the War Guilt Clause in the Treaty of Versailles?',opts:['The clause limiting Germany\'s army','Article 231 forcing Germany to accept sole responsibility for WW1','The clause demanding reparations','The clause giving Alsace-Lorraine to France'],ans:1},
+{t:'core',q:'Why did the USA never join the League of Nations?',opts:['Wilson refused to join','The Senate rejected membership in 1920','Britain blocked American entry','Germany objected'],ans:1},
+{t:'core',q:'Which crisis BEST showed the League\'s failure in the 1930s?',opts:['Aland Islands (1921)','Corfu incident (1923)','Abyssinian crisis (1935)','Upper Silesia (1921)'],ans:2},
+{t:'core',q:'What did the Munich Agreement (1938) give Hitler?',opts:['Austria','The Rhineland','The Sudetenland','Danzig'],ans:2},
+{t:'core',q:'What was the Truman Doctrine (1947)?',opts:['A plan to rebuild European economies','USA pledge to support free peoples resisting communist subjugation','Agreement to divide Germany','US policy of isolationism'],ans:1},
+{t:'core',q:'What ended the Berlin Blockade (1948-49)?',opts:['NATO threatened military action','A UN resolution condemned it','The successful Western Airlift made it ineffective and Stalin backed down','East Germany withdrew Soviet forces'],ans:2},
+{t:'core',q:'What was the result of the Korean War (1950-53)?',opts:['Complete US victory','Communist North conquered the South','Military stalemate — Korea divided at 38th parallel as before','China defeated and withdrew'],ans:2},
+{t:'core',q:'What resolved the Cuban Missile Crisis?',opts:['USA invaded Cuba','UN mediated a peace deal','Khrushchev removed missiles; USA promised not to invade Cuba','Both sides launched nuclear weapons'],ans:2},
+{t:'core',q:'Why did the USA fail in Vietnam?',opts:['Lack of weapons','Guerrilla warfare, public opposition at home and Ho Chi Minh\'s popular support made victory impossible','The USSR directly fought US troops','South Vietnam surrendered immediately'],ans:1},
+{t:'ussr',q:'What was the Brezhnev Doctrine?',opts:['USSR right to trade with Eastern Europe','USSR right to intervene militarily wherever communism was threatened','Agreement to share nuclear weapons','USSR promise not to interfere in Eastern European affairs'],ans:1},
+{t:'ussr',q:'Why was the Berlin Wall built in August 1961?',opts:['To prevent Western spies entering East Berlin','To stop 3 million East Germans who had fled West through Berlin','For military defence against NATO','To mark Germany\'s permanent division'],ans:1},
+{t:'ussr',q:'What was the outcome of the Hungarian Uprising (1956)?',opts:['Hungary gained independence','USA sent troops to help','200,000 Soviet troops crushed it; 20,000 Hungarians killed; Nagy later executed','The UN negotiated a Soviet withdrawal'],ans:2},
+{t:'ussr',q:'What did Dubcek mean by socialism with a human face (1968)?',opts:['Turning Czechoslovakia into a capitalist democracy','Communist rule combined with free press, political debate and economic reform','Expelling Soviet troops from Czechoslovakia','Forming a military alliance with the West'],ans:1},
+{t:'ussr',q:'Why did communism collapse in Eastern Europe in 1989?',opts:['NATO military pressure forced withdrawal','Gorbachev\'s reforms meant USSR would no longer intervene; economic failures; popular pressure','USA provided military support to anti-communist movements','The UN imposed sanctions on the Soviet Union'],ans:1},
+{t:'germany',q:'What was the stab in the back myth?',opts:['Germany\'s soldiers were beaten in battle','False belief Germany was betrayed from within by socialists and Jews, not defeated militarily','The idea that the Treaty of Versailles was unjust','The claim that the USA caused Germany\'s defeat'],ans:1},
+{t:'germany',q:'What happened during German hyperinflation in 1923?',opts:['Germany\'s economy boomed','Germany defaulted on reparations; France occupied the Ruhr; government printed money; savings became worthless','Germany refused reparations and was expelled from the League','Stresemann\'s reforms cured inflation overnight'],ans:1},
+{t:'germany',q:'What did Hitler learn from the Munich Putsch (1923)?',opts:['Armed uprising was the only way','He needed a bigger SA','He must pursue power LEGALLY through elections not revolution','He needed Soviet support'],ans:2},
+{t:'germany',q:'How many seats did the Nazis win in July 1932?',opts:['10% — a minor party','37.4% — largest party but not a majority','Over 50% — an outright majority','Exactly 44%'],ans:1},
+{t:'germany',q:'What was the Enabling Act (March 1933)?',opts:['A law banning the Communist Party','A law giving Hitler power to govern by decree without the Reichstag for 4 years','A law introducing compulsory Hitler Youth','A law stripping Jews of citizenship'],ans:1},
+{t:'germany',q:'What was the Night of the Long Knives (1934)?',opts:['Jewish leaders murdered','SA leadership (Rohm) and political rivals murdered by SS','Communist officials killed','Church leaders arrested'],ans:1},
+{t:'germany',q:'What were the Nuremberg Laws (1935)?',opts:['Laws reorganising the Nazi Party','Laws stripping Jews of citizenship and banning Jewish-non-Jewish marriage','Laws introducing compulsory Hitler Youth','Laws governing the new German army'],ans:1},
+{t:'germany',q:'What was Kristallnacht?',opts:['Night of Nazi Party celebrations in 1933','Night of 9-10 November 1938 when Jewish shops and synagogues were destroyed throughout Germany','Night of the Reichstag Fire (1933)','Night Hitler became Fuhrer (1934)'],ans:1},
+{t:'germany',q:'What role did Goebbels play?',opts:['Head of the Gestapo and SS','Minister for Propaganda — controlled all media, film and radio','Commander of the SA','Hitler\'s Foreign Minister'],ans:1},
+{t:'germany',q:'What was the July Plot (1944)?',opts:['Attempt by generals to surrender to the Allies','Colonel von Stauffenberg\'s bomb plot to assassinate Hitler on 20 July 1944','A coup attempt by the SA against Hitler','Rommel\'s plan to defect to the Allies'],ans:1},
+];
+
+const p1Qs=[
+{id:1,paper:'p1',marks:4,topic:'Treaty of Versailles',q:'Describe the main terms imposed on Germany by the Treaty of Versailles.',ms:'Award 1 mark for each accurate point (up to 4):\nArmy limited to 100,000 men / no air force\nReparations set at £6.6 billion\nArticle 231 War Guilt Clause\nAlsace-Lorraine given to France\nPolish Corridor created\nDanzig became a free city\nAll colonies lost\nRhineland demilitarised\nNo Anschluss with Austria'},
+{id:2,paper:'p1',marks:6,topic:'Appeasement',q:'Explain why Britain followed a policy of appeasement towards Hitler in the 1930s.',ms:'Award marks for EXPLAINED reasons:\nFear of war — genuine horror of another conflict after WW1; public would not support confrontation\nSympathy for Germany — Treaty of Versailles seen as too harsh; many felt Hitler had legitimate grievances\nEconomic weakness — Great Depression; could not afford rearmament\nFear of communism — many preferred Hitler to Stalin\n\nFor 5-6 marks: 2-3 developed explanations with clear causal links ("because", "this meant that").'},
+{id:3,paper:'p1',marks:10,topic:'Cold War',q:'"Stalin was entirely to blame for the outbreak of the Cold War." How far do you agree?',ms:'FOR (Stalin to blame):\nBroke Yalta promises — rigged elections in Eastern Europe\nImposed communist governments by 1949\nBerlin Blockade (1948) was naked aggression\nCominform used to spread communism\n\nAGAINST (USA also responsible):\nAtomic bomb dropped without warning Stalin\nMarshall Plan extended US economic influence\nTruman Doctrine used aggressive language\nUSA broke agreement on German reparations at Potsdam\n\nJUDGEMENT: Post-revisionist view — mutual misunderstanding and fear. A sustained and explicit conclusion is essential for top marks.'},
+{id:4,paper:'p1',marks:4,topic:'Weimar Germany',q:'Describe the problems faced by the Weimar Republic in the years 1919-23.',ms:'Award 1 mark each (up to 4):\nSpartacist revolt (January 1919)\nKapp Putsch (March 1920)\nFrench/Belgian occupation of the Ruhr (January 1923)\nHyperinflation 1923\nMunich Putsch (November 1923)\nStab in the back myth undermined government\nReparations burden crippled economy'},
+{id:5,paper:'p1',marks:6,topic:"Hitler's Rise",q:'Explain why Hitler was able to rise to power in Germany by 1933.',ms:'Well-explained reasons:\nImpact of Depression (1929) — unemployment rose to 6 million; gave Hitler mass audience for his promises\nNazi propaganda and Hitler\'s appeal — powerful oratory; simple scapegoats; promised work and national greatness\nFear of communism — middle classes backed Hitler as bulwark against communist revolution\nWeakness of opposition — SPD and KPD refused to cooperate\nMiscalculation of conservatives — von Papen/Hindenburg believed they could control Hitler\n\nFor 5-6 marks: 2-3 developed explanations with causal links.'},
+{id:6,paper:'p1',marks:10,topic:'Nazi Control',q:'"Nazi control of Germany was based entirely on terror and fear." How far do you agree?',ms:'FOR (terror was central):\nGestapo — 160,000 arrested 1933-39; network of informers\nSS — concentration camps from 1933\nNight of Long Knives showed Hitler would murder opponents\nPeople\'s Courts — no fair trials\n\nAGAINST (other methods equally important):\nPropaganda — radio, film, rallies created GENUINE enthusiasm not just fear\nEconomic success — unemployment eliminated by 1938; created real loyalty\nIdeology — many Germans genuinely agreed with Nazi aims\n\nJUDGEMENT: Terror was the foundation but propaganda and economic success created genuine support. Many Germans were enthusiastic, not just terrorised.'},
+];
+
+const p4Qs=[
+{id:7,paper:'p4',marks:15,topic:'Weimar Republic',q:'Write an account of the problems faced by the Weimar Republic in the years 1919-1923.',ms:'Level 4 (13-15): Logically sequenced with consistent causal linkage.\n\nCover causally linked:\n1. Weimar born in defeat — "November criminals" myth undermined from start\n2. Spartacist Revolt (Jan 1919) — government used Freikorps — empowered right-wing paramilitaries\n3. Kapp Putsch (1920) — only workers strike saved democracy — showed fragility\n4. Reparations — France occupied Ruhr (1923) — passive resistance — printed money — hyperinflation — middle class destroyed\n5. Hyperinflation — Munich Putsch (Nov 1923) — Hitler exploited instability\n\nKey phrases: "This led to..." / "As a result..." / "This in turn caused..."'},
+{id:8,paper:'p4',marks:25,topic:'Nazi Rise',q:'Discuss the significance of the Great Depression in helping Hitler come to power in Germany.',ms:'Level 4 (21-25): Multi-faceted analysis, sustained judgement.\n\nSignificant BECAUSE:\nNazi vote: 2.6% (1928) to 37.4% (July 1932) — almost entirely during Depression\n6 million unemployed — desperate people needed simple answers\nMade Nazi propaganda credible — promises of work, bread, national revival\nDiscredited democratic parties — Weimar coalition governments collapsed\n\nBut other factors ALSO significant:\nConservative miscalculation — von Papen/Hindenburg appointed Hitler\nStructural weaknesses of Weimar existed before the Depression\nHitler\'s personal appeal and Nazi organisation\nNazi vote was actually FALLING before appointment (Nov 1932)\n\nJUDGEMENT: The Depression was the MOST significant factor but worked in combination with existing weaknesses. Necessary but not on its own sufficient.'},
+{id:9,paper:'p4',marks:15,topic:'Nazi Consolidation 1933-34',q:'Write an account of how the Nazis consolidated their control over Germany between January 1933 and August 1934.',ms:'Level 4 (13-15): Logically sequenced, causal linkage.\n\n1. Hitler appointed Chancellor (Jan 1933) — appeared controllable in coalition\n2. Reichstag Fire (Feb 1933) — justified emergency powers — civil liberties suspended — communists arrested\n3. March 1933 election (44%) with SA intimidation\n4. Enabling Act (March 1933) — legal dictatorship passed 444-94\n5. Gleichschaltung — trade unions abolished, parties banned, federal states abolished\n6. Night of Long Knives (June 1934) — SA eliminated; army loyalty secured\n7. Hindenburg dies (Aug 1934) — Hitler becomes Fuhrer; personal army oath\nComplete dictatorship achieved through apparently legal means.'},
+{id:10,paper:'p4',marks:25,topic:'Propaganda',q:'Discuss how significant propaganda was in maintaining Nazi control over Germany 1933-1945.',ms:'Level 4 (21-25): Multi-faceted analysis, sustained judgement.\n\nFOR propaganda\'s significance:\nMass reach: radio in 70% of homes; only Nazi content broadcast\nFilm — Triumph of the Will; anti-Jewish films shaped perceptions\nNuremberg Rallies: mass spectacle creating national purpose\nCreated genuine enthusiasm, not just compliance\nIndoctrinated youth through schools and Hitler Youth\n\nOther methods equally significant:\nTerror (SS/Gestapo) — fear worked alongside propaganda\nEconomic success — unemployment reduction created real loyalty\nLegal control — Enabling Act removed alternatives\n\nLimitations:\nPrivate grumbling widespread — SD reports showed disbelief\nAfter Stalingrad (1943) propaganda could not conceal military reality\n\nJUDGEMENT: Propaganda highly significant especially 1933-42, but worked most powerfully in combination with terror and economic success.'},
+];
+
+const words=[
+{w:'War Guilt Clause',d:'Article 231 of Versailles — Germany forced to accept sole responsibility for WW1. Deeply resented.',c:'ck'},
+{w:'Reparations',d:'Payments demanded from Germany for war damage. Set at £6.6 billion in 1921.',c:'ck'},
+{w:'Diktat',d:'German for "dictated peace" — Germans\' name for the Treaty of Versailles because they were forced to sign without negotiation.',c:'ck'},
+{w:'Self-determination',d:'Wilson\'s principle that peoples should choose their own government. Applied inconsistently at Versailles.',c:'ck'},
+{w:'League of Nations',d:'International organisation (1920) to maintain peace. Fatally weakened by USA never joining. Failed to prevent WW2.',c:'ck'},
+{w:'Collective security',d:'The League principle that all member states would join together to resist aggression against any member.',c:'ck'},
+{w:'Appeasement',d:'British/French policy of giving in to Hitler\'s demands to avoid war. Reached its peak at Munich (1938). Ultimately failed.',c:'ck'},
+{w:'Anschluss',d:'Union of Germany and Austria, achieved March 1938. Forbidden by the Treaty of Versailles.',c:'ck'},
+{w:'Sudetenland',d:'German-speaking region of Czechoslovakia given to Hitler at the Munich Agreement (September 1938).',c:'ck'},
+{w:'Nazi-Soviet Pact',d:'Secret agreement (August 1939) between Germany and USSR not to attack each other and to divide Poland.',c:'ck'},
+{w:'Containment',d:'US Cold War policy of preventing the spread of communism. Based on the Domino Theory.',c:'ck'},
+{w:'Truman Doctrine',d:'US pledge (1947) to support free peoples resisting communist subjugation. Applied first to Greece and Turkey.',c:'ck'},
+{w:'Marshall Plan',d:'US programme (1947) providing $13 billion to rebuild Western European economies.',c:'ck'},
+{w:'Domino Theory',d:'Belief that if one country fell to communism, neighbours would follow. Basis for US Vietnam intervention.',c:'ck'},
+{w:'Iron Curtain',d:'Churchill\'s 1946 term for the division of Europe between Soviet-controlled East and democratic West.',c:'ck'},
+{w:'Satellite states',d:'Eastern European countries under Soviet control after 1945: Poland, Hungary, Czechoslovakia, Romania, Bulgaria, East Germany.',c:'sk'},
+{w:'Cominform',d:'Communist Information Bureau (1947) — coordinated Eastern European communist parties to follow Moscow.',c:'sk'},
+{w:'COMECON',d:'Council for Mutual Economic Assistance (1949) — bound Eastern European economies to USSR.',c:'sk'},
+{w:'Warsaw Pact',d:'Soviet-led military alliance (1955). Gave USSR formal military command over Eastern European armed forces.',c:'sk'},
+{w:'Brezhnev Doctrine',d:'USSR declared right to intervene militarily in any communist country where socialism was threatened (1968).',c:'sk'},
+{w:'Glasnost',d:'Gorbachev\'s policy of "openness" from 1985 — relaxing censorship. Contributed to fall of communism.',c:'sk'},
+{w:'Perestroika',d:'Gorbachev\'s policy of "restructuring" the Soviet economy from 1985.',c:'sk'},
+{w:'Solidarity',d:'Polish trade union (1980) led by Lech Walesa. 10 million members. Won free elections in 1989.',c:'sk'},
+{w:'Weimar Republic',d:'Democratic government of Germany 1919-1933. Abolished when Hitler passed the Enabling Act.',c:'dk'},
+{w:'Proportional representation',d:'Electoral system giving parties seats matching their vote share. Led to unstable coalitions in Weimar Germany.',c:'dk'},
+{w:'Hyperinflation',d:'Extreme rapid inflation in Germany 1923. Middle-class savings became worthless overnight.',c:'dk'},
+{w:'Enabling Act',d:'March 1933 law giving Hitler power to govern by decree without the Reichstag. The legal end of democracy.',c:'dk'},
+{w:'Night of the Long Knives',d:'30 June 1934. Hitler had SA leadership (Rohm) and rivals murdered. Secured army support.',c:'dk'},
+{w:'Reichstag Fire',d:'27 February 1933. Building burned down. Hitler used it to justify emergency powers and arrest communists.',c:'dk'},
+{w:'Gleichschaltung',d:'Nazi "coordination" 1933 — bringing all German institutions under Nazi control.',c:'dk'},
+{w:'Gestapo',d:'Nazi secret police. Used informers throughout society. 160,000 arrested 1933-39.',c:'dk'},
+{w:'Nuremberg Laws',d:'September 1935 laws stripping Jews of citizenship and banning marriage between Jews and non-Jews.',c:'dk'},
+{w:'Kristallnacht',d:'"Night of Broken Glass" (9-10 November 1938). 7,500 Jewish shops smashed, 400 synagogues burned, 91 killed, 30,000 arrested.',c:'dk'},
+{w:'Holocaust',d:'Systematic Nazi murder of 6 million Jews (and 500,000+ Roma, disabled etc.) 1941-45.',c:'dk'},
+{w:'Hitler Youth',d:'Nazi youth organisation for boys — compulsory from 1939. Physical training and ideology.',c:'dk'},
+{w:'Lebensraum',d:'"Living space" — Hitler\'s belief Germany needed land in Eastern Europe for German settlers.',c:'dk'},
+{w:'Stresemann',d:'Weimar Chancellor/Foreign Minister 1923-29. Stabilised currency, negotiated Dawes Plan, achieved Locarno Treaties.',c:'dk'},
+];
+
+// === STATE ===
+let fcData = [...cards];
+let fcIdx = 0;
+let qPool = [], qIdx = 0, qScore = 0, qAnswered = false, qTopic = 'all';
+
+// === TAB NAVIGATION ===
+function showTab(id, btn) {
+  document.querySelectorAll('.tc').forEach(t => t.classList.remove('on'));
+  document.querySelectorAll('.nb').forEach(b => b.classList.remove('on'));
+  document.getElementById(id).classList.add('on');
+  btn.classList.add('on');
+  if (id === 'keywords') renderKW();
+  if (id === 'practice') renderEP();
+  if (id === 'quiz') { if (!document.getElementById('quizArea').innerHTML) startQ('all', document.querySelector('.qtb.on')); }
+}
+
+function showSub(btn, id) {
+  document.querySelectorAll('.sc').forEach(s => s.classList.remove('on'));
+  document.querySelectorAll('.sb').forEach(b => b.classList.remove('on'));
+  document.getElementById(id).classList.add('on');
+  btn.classList.add('on');
+}
+
+function togT(hd) {
+  hd.classList.toggle('open');
+  hd.nextElementSibling.classList.toggle('on');
+}
+
+// === FLASHCARDS ===
+const fcLabels = {core:'🌍 Core Content', ussr:'🛡️ USSR / Paper 2', weimar:'🏛️ Weimar Republic', nazis:'📣 Nazi Rise', control:'👁️ Nazi Control', life:'👥 Life in Nazi Germany'};
+
+function filterCards(topic, btn) {
+  document.querySelectorAll('.fc-fb').forEach(b => b.classList.remove('on'));
+  btn.classList.add('on');
+  fcData = topic === 'all' ? [...cards] : cards.filter(c => c.t === topic);
+  fcIdx = 0;
+  renderCard();
+}
+
+function renderCard() {
+  const c = fcData[fcIdx];
+  document.getElementById('fcCard').classList.remove('flipped');
+  document.getElementById('fcQ').textContent = c.q;
+  document.getElementById('fcA').textContent = c.a;
+  document.getElementById('fcTop').textContent = fcLabels[c.t] || c.t;
+  document.getElementById('fcCt').textContent = 'Card ' + (fcIdx + 1) + ' of ' + fcData.length;
+  const pct = Math.round(((fcIdx + 1) / fcData.length) * 100);
+  const bar = document.getElementById('fcBar');
+  bar.style.width = pct + '%';
+  const cols = {core:'var(--core)', ussr:'var(--src)', weimar:'var(--depth)', nazis:'var(--depth)', control:'var(--depth)', life:'var(--depth)'};
+  bar.style.background = cols[c.t] || 'var(--gold)';
+  document.getElementById('fcPB').disabled = fcIdx === 0;
+  document.getElementById('fcNB').disabled = fcIdx === fcData.length - 1;
+}
+
+function fcFlip() { document.getElementById('fcCard').classList.toggle('flipped'); }
+function fcNext() { if (fcIdx < fcData.length - 1) { fcIdx++; renderCard(); } }
+function fcPrev() { if (fcIdx > 0) { fcIdx--; renderCard(); } }
+
+// === QUIZ ===
+function shuffle(a) {
+  const b = [...a];
+  for (let i = b.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [b[i], b[j]] = [b[j], b[i]];
+  }
+  return b;
+}
+
+function startQ(topic, btn) {
+  document.querySelectorAll('.qtb').forEach(b => b.classList.remove('on'));
+  btn.classList.add('on');
+  qTopic = topic;
+  if (topic === 'all') qPool = shuffle([...quizQ]);
+  else if (topic === 'germany') qPool = shuffle(quizQ.filter(q => q.t === 'germany'));
+  else qPool = shuffle(quizQ.filter(q => q.t === topic));
+  qIdx = 0; qScore = 0; qAnswered = false;
+  renderQ();
+}
+
+function renderQ() {
+  const el = document.getElementById('quizArea');
+  if (qIdx >= qPool.length) { showScore(el); return; }
+  const q = qPool[qIdx];
+  const pct = Math.round((qIdx / qPool.length) * 100);
+  const em = {core:'🌍', ussr:'🛡️', germany:'🇩🇪'};
+  const wrap = document.createElement('div');
+  wrap.className = 'qwrap';
+  wrap.innerHTML = `
+    <div class="qprog"><div class="qpb"><div class="qpf" style="width:${pct}%"></div></div>
+    <span class="qct">${em[q.t] || '📖'} Q${qIdx+1}/${qPool.length} &nbsp;|&nbsp; ✓ ${qScore}</span></div>
+    <div class="qtxt">${q.q}</div>
+    <div class="opts" id="optWrap"></div>
+    <div id="qfb" style="display:none" class="qfb"></div>`;
+  el.innerHTML = '';
+  el.appendChild(wrap);
+  const optWrap = document.getElementById('optWrap');
+  q.opts.forEach((o, i) => {
+    const b = document.createElement('button');
+    b.className = 'opt';
+    b.textContent = String.fromCharCode(65 + i) + '. ' + o;
+    b.dataset.idx = i;
+    b.addEventListener('click', function() { checkA(i, q.ans, this); });
+    optWrap.appendChild(b);
+  });
+  qAnswered = false;
+}
+
+function checkA(ch, cor, btn) {
+  if (qAnswered) return;
+  qAnswered = true;
+  document.querySelectorAll('.opt').forEach(b => b.disabled = true);
+  const fb = document.getElementById('qfb');
+  if (ch === cor) {
+    btn.classList.add('correct'); qScore++;
+    const msgs = ['✅ Correct!', '⭐ Excellent!', '✅ Well done!', '🎯 Spot on!'];
+    fb.className = 'qfb fbok';
+    fb.textContent = msgs[Math.floor(Math.random() * msgs.length)];
+  } else {
+    btn.classList.add('wrong');
+    document.querySelectorAll('.opt')[cor].classList.add('show-c');
+    fb.className = 'qfb fbno';
+    fb.textContent = '❌ Not quite — the correct answer is highlighted.';
+  }
+  fb.style.display = 'block';
+  const nxt = document.createElement('button');
+  nxt.className = 'qnxt';
+  nxt.textContent = (qIdx + 1 < qPool.length) ? 'Next question →' : 'See my score →';
+  nxt.addEventListener('click', function() { qIdx++; qAnswered = false; renderQ(); });
+  document.querySelector('.qwrap').appendChild(nxt);
+}
+
+function showScore(el) {
+  const tot = qPool.length, pct = Math.round((qScore / tot) * 100);
+  let em, msg;
+  if (pct >= 85) { em = '🏆'; msg = 'Outstanding! Excellent historical knowledge.'; }
+  else if (pct >= 70) { em = '⭐'; msg = 'Strong performance — review any wrong answers.'; }
+  else if (pct >= 50) { em = '📚'; msg = 'Good effort — focus on the topics you found tricky.'; }
+  else { em = '💪'; msg = 'Keep revising — use the flashcards to consolidate key facts.'; }
+  const col = pct >= 70 ? 'var(--src)' : 'var(--core)';
+  el.innerHTML = `<div class="scr">
+    <div class="scr-em">${em}</div>
+    <div class="scr-ttl">Quiz complete</div>
+    <div class="scr-n" style="color:${col}">${qScore} / ${tot}</div>
+    <div class="scr-msg">${msg}</div>
+    <button class="scr-btn" id="retryBtn">🔄 Try again</button>
+    <button class="scr-btn s" id="allBtn">⭐ All topics</button>
+  </div>`;
+  document.getElementById('retryBtn').addEventListener('click', function() {
+    startQ(qTopic, document.querySelector('.qtb.on'));
+  });
+  document.getElementById('allBtn').addEventListener('click', function() {
+    startQ('all', document.querySelectorAll('.qtb')[0]);
+  });
+}
+
+// === EXAM PRACTICE ===
+function renderEP() {
+  document.getElementById('p1-sc').innerHTML = p1Qs.map(q => makeEQ(q)).join('');
+  document.getElementById('p2-sc').innerHTML = '<div style="background:var(--src-l);border:2px solid var(--src-b);border-radius:var(--r);padding:14px;margin-bottom:14px;"><strong style="color:#1A5C3A">📜 Paper 2 source practice is in the Source Skills tab.</strong><p style="font-size:.85rem;margin-top:5px">Switch to the Source Skills tab for practice sources and questions on How did the USSR control Eastern Europe?</p></div>';
+  document.getElementById('p4-sc').innerHTML = p4Qs.map(q => makeEQ(q)).join('');
+  addMSListeners();
+}
+
+function makeEQ(q) {
+  const tags = {p1:'<span class="eqpaper p1t">Paper 1</span>', p4:'<span class="eqpaper p4t">Paper 4</span>'};
+  const ms = q.ms.replace(/\n/g, '<br>');
+  return `<div class="eqc"><div class="eqhd"><div class="eqnum">${q.id}</div>${tags[q.paper] || ''}<span style="font-size:.78rem;font-weight:700;color:var(--tl)">${q.topic}</span><span class="eqmk">[${q.marks} marks]</span></div><div class="eqbd"><div class="eqq">${q.q}</div><button class="msbtn" data-target="eq${q.id}">📋 Show mark scheme</button><div class="msbox" id="eq${q.id}"><div class="mslbl">✓ Mark scheme</div>${ms}</div></div></div>`;
+}
+
+function addMSListeners() {
+  document.querySelectorAll('.msbtn').forEach(btn => {
+    btn.addEventListener('click', function() {
+      const target = this.dataset.target;
+      toggleMS(target, this);
+    });
+  });
+  document.querySelectorAll('.msbtn[data-src]').forEach(btn => {
+    btn.addEventListener('click', function() {
+      const target = this.dataset.src;
+      toggleMS(target, this);
+    });
+  });
+}
+
+function toggleMS(id, btn) {
+  const m = document.getElementById(id);
+  if (!m) return;
+  m.classList.toggle('on');
+  if (btn) btn.textContent = m.classList.contains('on') ? '🔼 Hide mark scheme' : '📋 Show mark scheme';
+}
+
+function showEP(id, btn) {
+  document.querySelectorAll('.epsc').forEach(s => s.classList.remove('on'));
+  document.querySelectorAll('.epb').forEach(b => b.classList.remove('on'));
+  document.getElementById(id).classList.add('on');
+  btn.classList.add('on');
+}
+
+// Source skills mark scheme buttons
+function initSourceBtns() {
+  document.querySelectorAll('.msbtn').forEach(btn => {
+    if (!btn.dataset.listenerAdded) {
+      btn.dataset.listenerAdded = 'true';
+      btn.addEventListener('click', function() {
+        const t = this.dataset.target || this.getAttribute('onclick');
+        if (this.dataset.target) toggleMS(this.dataset.target, this);
+      });
+    }
+  });
+}
+
+// === KEY WORDS ===
+function renderKW() {
+  const v = document.getElementById('kwSearch').value.toLowerCase();
+  const g = document.getElementById('kwGrid');
+  const n = document.getElementById('kwNone');
+  const filtered = words.filter(w => w.w.toLowerCase().includes(v) || w.d.toLowerCase().includes(v));
+  if (!filtered.length) { g.innerHTML = ''; n.style.display = 'block'; return; }
+  n.style.display = 'none';
+  g.innerHTML = [...filtered].sort((a, b) => a.w.localeCompare(b.w)).map(w =>
+    `<div class="kwc ${w.c}"><div class="kww">${w.w}</div><div class="kwd">${w.d}</div></div>`
+  ).join('');
+}
+
+// === INIT ===
+filterCards('all', document.querySelector('.fc-fb.on'));
+renderKW();
+renderEP();
+startQ('all', document.querySelector('.qtb.on'));
+
+// Wire up source skill mark scheme buttons (they use onclick in HTML)
+document.querySelectorAll('[data-ms]').forEach(btn => {
+  btn.addEventListener('click', function() {
+    toggleMS(this.dataset.ms, this);
+  });
+});
+</script>
+</body>
+</html>
